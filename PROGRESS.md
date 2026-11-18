@@ -42,7 +42,7 @@ While waiting, prep the next step: Sajeera and Andrew write code on a sample, Du
 - [x] Commit the repo (scripts, docs, tracker, results; `data/` stays out of git)
 - [x] Push to GitHub (repo is private)
 - [x] Add Sajeera, Andrew, Nathan as GitHub collaborators
-- [x] Upload `data/clean/emails_clean.parquet` (313 MB) to Teams files
+- [x] Clean data committed to the repo as parts in `data/clean/emails_clean/` (no server or Teams download needed)
 - [x] Repo link and setup steps (`README.md`) sent to everyone
 - [x] Due date and step deadlines posted in Teams
 
@@ -59,7 +59,7 @@ Run `scripts/02_export_emails.py`, then `scripts/03_clean_emails.py` (see README
 - [x] Log every count in the funnel log below
 - [x] Run on the real data: 517,401 -> 206,607 clean emails (529 name an LJM, Raptor, Talon or Chewco deal)
 - [x] Finding for steps 3-4: Fastow, Glisan, Kopper, Causey and McMahon have **no mailbox** in the corpus. Their emails appear only in others' mailboxes, mainly `buy-r` (Rick Buy, Chief Risk Officer), `lay-k`, `skilling-j`, `whalley-g`/`whalley-l`, `kaminski-v` and `shackleton-s`.
-- **Done when:** clean file is shared and counts are logged
+- **Done when:** clean data is in the repo and counts are logged
 
 ## Step 3: Deal, people and term lists (Nathan)
 Save these exact file names, since the scripts read them:
@@ -71,7 +71,7 @@ Save these exact file names, since the scripts read them:
 - **Done when:** lists are committed to the repo and posted in Teams
 
 ## Step 4: Network: find the SPE cohort (Sajeera)
-Input: `data/clean/emails_clean.parquet` (from Teams; columns listed in README). Use `sender_person` and `recipient_persons`.
+Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo; columns listed in README). Use `sender_person` and `recipient_persons`.
 - [ ] Build the sender-to-recipient graph
 - [ ] Mark seed people from Nathan's list
 - [ ] Louvain community detection; pick the community with the most seeds
@@ -81,7 +81,7 @@ Input: `data/clean/emails_clean.parquet` (from Teams; columns listed in README).
 - **Done when:** cohort list and flags are handed to Andrew, count logged
 
 ## Step 5: Keyword ranking (Andrew)
-Input: `data/clean/emails_clean.parquet` (from Teams). Search `subject` + `body`.
+Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo). Search `subject` + `body`.
 - [ ] Rank emails by the term lists with BM25 on the clean file (for example the `rank_bm25` package). The server's BM25 still includes the duplicates removed in step 2.
 - [ ] Read 20 random hits per word; drop words that mostly return noise
 - [ ] Keep emails that name an SPE or deal

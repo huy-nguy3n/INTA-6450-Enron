@@ -4,7 +4,7 @@ Run after 02_export_emails.py:
     python scripts/03_clean_emails.py
 
 Reads  data/raw/emails_raw.parquet
-Writes data/clean/emails_clean.parquet       (not committed; share via Teams/OneDrive)
+Writes data/clean/emails_clean/part-*.parquet (committed; each part under 50 MB for GitHub)
        results/funnel_step2.csv              (counts for the funnel log)
        results/step2_dropped_sample.csv      (100 dropped emails to spot-check by hand)
        results/step2_alias_review.csv        (address variants that may be the same person)
@@ -23,7 +23,8 @@ import pandas as pd
 
 ROOT = Path(os.environ.get("ENRON_ROOT", Path(__file__).resolve().parent.parent))
 RAW = ROOT / "data" / "raw" / "emails_raw.parquet"
-OUT = ROOT / "data" / "clean" / "emails_clean.parquet"
+OUT = ROOT / "data" / "clean" / "emails_clean"      # folder of parts; read with pd.read_parquet(OUT)
+PART_ROWS = 25_000                                   # keeps each part well under GitHub's 100 MB limit
 RES = ROOT / "results"
 ALIAS_FILE = ROOT / "lists" / "aliases.csv"
 DEALS_FILE = ROOT / "lists" / "deals.txt"        # one deal name per line (step 3); defaults below
@@ -265,8 +266,13 @@ def main():
     cols = ["id", "mailbox", "mailboxes", "copies", "date", "sender", "sender_person",
             "recipients", "cc", "bcc", "recipient_persons", "n_recipients",
             "subject", "thread_subject", "body", "body_new", "is_forward_only", "kept_for_deal_name"]
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    df[cols].to_parquet(OUT, index=False)
+    OUT.mkdir(parents=True, exist_ok=True)
+    for old in OUT.glob("part-*.parquet"):
+        old.unlink()
+    out = df[cols].sort_values("date").reset_index(drop=True)
+    for i, start in enumerate(range(0, len(out), PART_ROWS)):
+        out.iloc[start:start + PART_ROWS].to_parquet(OUT / f"part-{i:02d}.parquet", index=False,
+                                                     compression="zstd")
     pd.DataFrame(funnel).to_csv(RES / "funnel_step2.csv", index=False)
     print(f"\nSaved {len(df):,} clean emails to {OUT}")
     print("Counts: results/funnel_step2.csv | spot-check: results/step2_dropped_sample.csv"

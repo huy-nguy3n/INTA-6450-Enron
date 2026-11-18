@@ -44,7 +44,7 @@ and `results/feasibility_counts.csv`. Post both in Teams.
 ```bash
 pip install -r requirements.txt               # adds pyarrow and tqdm
 python scripts/02_export_emails.py            # once, about 10-30 min -> data/raw/emails_raw.parquet
-python scripts/03_clean_emails.py             # a few minutes -> data/clean/emails_clean.parquet
+python scripts/03_clean_emails.py             # a few minutes -> data/clean/emails_clean/part-*.parquet
 ```
 
 `03_clean_emails.py` prints the email count after every rule and writes:
@@ -57,7 +57,16 @@ The clean file has one row per unique email with: `id`, `mailbox`, `mailboxes` (
 `subject`, `thread_subject` (RE:/FW: removed), `body` (full text, forwards included), `body_new` (only what the
 sender wrote), `is_forward_only`.
 
-`data/` is not committed. Share `data/clean/emails_clean.parquet` through Teams, or each person reruns the two scripts.
+**The clean data is in the repo**, so you don't need the server. After pulling, load it with:
+
+```python
+import pandas as pd
+df = pd.read_parquet("data/clean/emails_clean")   # all 206,607 emails, read from 9 parts
+```
+
+It's split into parts under 50 MB because GitHub rejects files over 100 MB. The raw export (`data/raw/`) stays out of git.
+Only rerun and commit the cleaner when the group agrees to change the data: every committed version stays in git
+history (about 185 MB each time).
 
 ## Full data
 
