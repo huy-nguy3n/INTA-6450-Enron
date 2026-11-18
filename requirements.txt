@@ -1,0 +1,5 @@
+# Course server runs Elasticsearch 7.16.2, so the client must be 7.x
+elasticsearch>=7.16,<8
+pandas
+pyarrow
+tqdm

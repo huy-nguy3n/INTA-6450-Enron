@@ -1,0 +1,7 @@
+step,what,emails_in,emails_out
+2a,Exported from server,517401,517401
+2b,Remove duplicate copies,517401,254359
+2c,Drop missing or corrupted dates,254359,253877
+2d,Remove near-duplicates (time zone shifts),253877,246050
+2e,"Drop mass emails, lists, newsletters",246050,233331
+2f,Keep June 1999 - Dec 2001,233331,206607

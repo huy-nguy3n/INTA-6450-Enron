@@ -1,0 +1,125 @@
+# Progress Tracker
+
+**Due: Monday, Dec 7, 2026, 8:59 pm PST.** Target submit: Dec 7 by noon (buffer).
+
+Step numbers here (0-10) are the group's steps. The numbered lists on each person's page of the PDF plan are separate.
+
+Tick a box when it's done (edit this file on GitHub, or ask in Teams).
+Status: ⬜ not started · 🟨 in progress · ✅ done
+
+| Step | Task | Owner | Needs | Deadline | Status |
+|---|---|---|---|---|---|
+| 0 | Test searches and topic decision | Duc Huy, all agree | - | Wed Nov 18 | 🟨 |
+| 1 | Shared setup (repo, Teams, funnel log) | Duc Huy | 0 | Wed Nov 18 | ⬜ |
+| 2 | Export and clean the emails | Duc Huy | 1 | Fri Nov 20 | 🟨 (spot-check left) |
+| 3 | Deal, people and term lists | Nathan | 1 | Fri Nov 20 | ⬜ |
+| 4 | Network: find the SPE cohort | Sajeera | 2, 3 | Tue Nov 24 | ⬜ |
+| 5 | Keyword ranking | Andrew | 2, 3 | Tue Nov 24 | ⬜ |
+| 6 | Sign scoring and combining | Andrew | 4, 5 | Mon Nov 30 | 🟨 |
+| 7 | Validation and threshold tuning | Duc Huy, Andrew | 6 | Wed Dec 2 | ⬜ |
+| 8 | Pick the final 5-8 emails | Duc Huy, second reviewer | 7 | Thu Dec 3 | ⬜ |
+| 9 | Email analysis and paper sections | All | 8 | Sat Dec 5 | ⬜ |
+| 10 | Merge, proofread, submit | Duc Huy | 9 | Mon Dec 7, noon | ⬜ |
+
+Thanksgiving is Thu Nov 26, so steps 4-5 are due before it.
+Steps 2 and 3 can run at the same time. Steps 4 and 5 can run at the same time.
+While waiting, prep the next step: Sajeera and Andrew write code on a sample, Duc Huy builds the validation set.
+
+---
+
+## Step 0: Test searches and topic decision (Duc Huy, all agree)
+- [x] Run `scripts/01_feasibility_search.py`
+- [x] Result: SPE terms return real deal emails; California "Death Star" returns only a cafeteria newsletter. Go with SPE.
+- [ ] Post results in Teams
+- [ ] Everyone agrees on the definition below
+
+> **Definition:** an email counts only if (1) it is about a specific SPE transaction (LJM1, LJM2, the Raptors such as Talon, Timberwolf, Porcupine, Bobcat, or Chewco and Rhythms), and (2) it shows the goal was the accounting result (keeping debt or losses off the books, or booking earnings) rather than moving real economic risk to an outside party. An Enron insider on both sides of the deal is a strong sign.
+
+## Step 1: Shared setup (Duc Huy)
+- [ ] Commit and push the repo; add Sajeera, Andrew, Nathan as GitHub collaborators
+- [ ] Everyone clones the repo and runs the setup in `README.md`
+- [ ] Pin the due date and step deadlines in Teams
+
+## Step 2: Export and clean the emails (Duc Huy)
+Run `scripts/02_export_emails.py`, then `scripts/03_clean_emails.py` (see README).
+- [x] Export all emails (from the server or the zip) into one table: id, mailbox, date, sender, recipients, cc, subject, body
+- [x] Remove duplicates (same email appears in several folders), plus near-duplicates from time zone shifts
+- [x] Strip quoted replies (`body_new`; full `body` kept for forwarded evidence)
+- [x] Drop bad dates, mass emails (more than 25 recipients), newsletters; emails naming an SPE deal are always kept
+- [ ] Spot-check `results/step2_dropped_sample.csv` (fill in `relevant_yes_no`)
+- [x] Merge middle-initial address variants automatically
+- [ ] Confirm aliases for SPE people once step 3's people list exists (`results/step2_alias_review.csv` -> `lists/aliases.csv`)
+- [x] Keep June 1999 - Dec 2001 (2002 SPE emails saved in `results/step2_spe_after_window.csv`)
+- [x] Log every count in the funnel log below
+- **Done when:** clean file is shared and counts are logged
+
+## Step 3: Deal, people and term lists (Nathan)
+- [ ] Deal names from the Powers Report (check spellings)
+- [ ] People tied to SPE deals; note who has their own mailbox
+- [ ] Terms: credit capacity, equity loan, guarantee, restructure, quarter-end, 3 percent
+- **Done when:** lists are saved in `lists/` (committed to the repo) and posted in Teams
+
+## Step 4: Network: find the SPE cohort (Sajeera)
+- [ ] Build the sender-to-recipient graph
+- [ ] Mark seed people from Nathan's list
+- [ ] Louvain community detection; pick the community with the most seeds
+- [ ] Betweenness centrality; seeds plus the top 15% form the cohort
+- [ ] Flag "both sides" threads (an Enron approver plus an LJM-linked person)
+- [ ] Make one network chart for the paper
+- **Done when:** cohort list and flags are handed to Andrew, count logged
+
+## Step 5: Keyword ranking (Andrew)
+- [ ] Rank emails by the term lists (the server already scores with BM25)
+- [ ] Read 20 random hits per word; drop words that mostly return noise
+- [ ] Keep emails that name an SPE or deal
+- **Done when:** candidate set saved, count logged
+
+## Step 6: Sign scoring and combining (Andrew)
+- [x] Write a description of each sign (Andrew, Nov 18) -> `docs/SIGN_DESCRIPTIONS.md`
+- [ ] Embed emails and sign descriptions; score each email against each sign
+- [ ] Mark a sign present when an email is in the top 5% for it
+- [ ] Combine: SPE mention plus at least 2 other signs, bonus for cohort or "both sides"
+- **Done when:** ranked list of threads saved, count logged
+
+## Step 7: Validation and threshold tuning (Duc Huy, Andrew)
+- [ ] Duc Huy: build known-suspicious threads (Powers Report dates; leads already found: Dec 2000 Raptor credit-capacity reports, Feb 2001 Raptor 2 to Raptor 4 swap transfer) and known-routine ones
+- [ ] Check where they rank; send results to Andrew
+- [ ] Andrew: tune thresholds and hand over the top 50 threads
+- **Done when:** suspicious threads rank high, routine ones rank low, top 50 delivered
+
+## Step 8: Pick the final 5-8 emails (Duc Huy, second reviewer)
+- [ ] Write the selection criteria before reading
+- [ ] Two people read the top threads and agree on 5-8 emails
+- [ ] Save each email's full text, sender, recipients, date
+- **Done when:** final emails saved in `results/final_emails/`
+
+## Step 9: Email analysis and paper sections (All)
+- [ ] Duc Huy: for each email, an accurate summary, signs present, evidence for and against, tie to the definition
+- [ ] Nathan: data and cleaning section, external sources
+- [ ] Sajeera: strategy overview, network method and chart
+- [ ] Andrew: text search and scoring method
+- [ ] Everyone: one paragraph on what to fix next time and what can't be fixed
+
+## Step 10: Merge, proofread, submit (Duc Huy)
+- [ ] Merge all sections; add the definition and the funnel table
+- [ ] Citations, AI disclosure, all names and group number on page 1
+- [ ] Everyone reviews the full draft
+- [ ] Submit on Canvas with the group number in the file name
+
+---
+
+## Funnel log (fill in real counts)
+
+| Step | What it did | Emails in | Emails out | Who |
+|---|---|---|---|---|
+| Start | Full index `enron` | - | 517,401 | Duc Huy |
+| 2b | Remove duplicate copies | 517,401 | 254,359 | Duc Huy |
+| 2c | Drop missing or corrupted dates | 254,359 | 253,877 | Duc Huy |
+| 2d | Remove near-duplicates (time zone shifts) | 253,877 | 246,050 | Duc Huy |
+| 2e | Drop mass emails, lists, newsletters (SPE deal emails kept) | 246,050 | 233,331 | Duc Huy |
+| 2f | Keep June 1999 - Dec 2001 | 233,331 | 206,607 | Duc Huy |
+| 4 | Cohort emails | | | Sajeera |
+| 5 | SPE or deal name | | | Andrew |
+| 6 | 2 or more signs | | | Andrew |
+| 7 | Top threads after tuning | | 50 | Andrew |
+| 8 | Final emails | | 5-8 | Duc Huy |
