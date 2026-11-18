@@ -7,14 +7,15 @@ Goal: find 5-8 emails showing SPE abuse (LJM / Raptors), logging the email count
 ## Start here
 | File | What it is |
 |---|---|
-| `PROGRESS.md` | Steps 0-10, who owns each, checklists, funnel log. Tick boxes as you finish. |
+| `PROGRESS.md` | Steps 0-10, who owns each, checklists, funnel log. Tick boxes as you finish. Source of truth if it disagrees with the PDF. |
 | `docs/ASSIGNMENT.md` | Part 2 instructions, data access, rubric |
 | `docs/PLAN.md` | Definition, signs of wrongdoing, funnel |
 | `docs/SIGN_DESCRIPTIONS.md` | The 9 signs, written for the embedding search |
 | `docs/SOURCES.md` | Sources to cite and what each is for |
-| `docs/Enron_Part2_Group_Plan.pdf` | Printable plan, one page per person |
+| `docs/Enron_Part2_Group_Plan.pdf` | Printable plan, one page per person (original split; step 2 has since moved to Duc Huy) |
 | `scripts/` | Code, numbered in run order |
-| `results/` | Outputs (step 0 feasibility report is already there) |
+| `results/` | Outputs: step 0 feasibility report, step 2 funnel counts and spot-check files |
+| `lists/` | Deal, people, term and alias lists (step 3) that the scripts read |
 | `notebooks/` | Put the course starter notebook here (download from Canvas) |
 
 ## Setup (once)

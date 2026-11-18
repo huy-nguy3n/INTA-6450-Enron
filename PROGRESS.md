@@ -2,6 +2,9 @@
 
 **Due: Monday, Dec 7, 2026, 8:59 pm PST.** Target submit: Dec 7 by noon (buffer).
 
+Last updated: Wed Nov 18 (step 2 cleaning done, repo committed).
+
+This file is the source of truth. If it disagrees with the PDF plan (for example, step 2 moved from Nathan to Duc Huy), follow this file.
 Step numbers here (0-10) are the group's steps. The numbered lists on each person's page of the PDF plan are separate.
 
 Tick a box when it's done (edit this file on GitHub, or ask in Teams).
@@ -10,7 +13,7 @@ Status: ⬜ not started · 🟨 in progress · ✅ done
 | Step | Task | Owner | Needs | Deadline | Status |
 |---|---|---|---|---|---|
 | 0 | Test searches and topic decision | Duc Huy, all agree | - | Wed Nov 18 | 🟨 |
-| 1 | Shared setup (repo, Teams, funnel log) | Duc Huy | 0 | Wed Nov 18 | ⬜ |
+| 1 | Shared setup (repo, Teams, funnel log) | Duc Huy | 0 | Wed Nov 18 | 🟨 |
 | 2 | Export and clean the emails | Duc Huy | 1 | Fri Nov 20 | 🟨 (spot-check left) |
 | 3 | Deal, people and term lists | Nathan | 1 | Fri Nov 20 | ⬜ |
 | 4 | Network: find the SPE cohort | Sajeera | 2, 3 | Tue Nov 24 | ⬜ |
@@ -36,7 +39,10 @@ While waiting, prep the next step: Sajeera and Andrew write code on a sample, Du
 > **Definition:** an email counts only if (1) it is about a specific SPE transaction (LJM1, LJM2, the Raptors such as Talon, Timberwolf, Porcupine, Bobcat, or Chewco and Rhythms), and (2) it shows the goal was the accounting result (keeping debt or losses off the books, or booking earnings) rather than moving real economic risk to an outside party. An Enron insider on both sides of the deal is a strong sign.
 
 ## Step 1: Shared setup (Duc Huy)
-- [ ] Commit and push the repo; add Sajeera, Andrew, Nathan as GitHub collaborators
+- [x] Commit the repo (scripts, docs, tracker, results; `data/` stays out of git)
+- [ ] Push to GitHub (repo is private)
+- [ ] Add Sajeera, Andrew, Nathan as GitHub collaborators
+- [ ] Upload `data/clean/emails_clean.parquet` (313 MB) to Teams files
 - [ ] Everyone clones the repo and runs the setup in `README.md`
 - [ ] Pin the due date and step deadlines in Teams
 
@@ -51,15 +57,20 @@ Run `scripts/02_export_emails.py`, then `scripts/03_clean_emails.py` (see README
 - [ ] Confirm aliases for SPE people once step 3's people list exists (`results/step2_alias_review.csv` -> `lists/aliases.csv`)
 - [x] Keep June 1999 - Dec 2001 (2002 SPE emails saved in `results/step2_spe_after_window.csv`)
 - [x] Log every count in the funnel log below
+- [x] Run on the real data: 517,401 -> 206,607 clean emails (529 name an LJM, Raptor, Talon or Chewco deal)
 - **Done when:** clean file is shared and counts are logged
 
 ## Step 3: Deal, people and term lists (Nathan)
-- [ ] Deal names from the Powers Report (check spellings)
-- [ ] People tied to SPE deals; note who has their own mailbox
-- [ ] Terms: credit capacity, equity loan, guarantee, restructure, quarter-end, 3 percent
-- **Done when:** lists are saved in `lists/` (committed to the repo) and posted in Teams
+Save these exact file names, since the scripts read them:
+- [ ] `lists/deals.txt`: deal and vehicle names from the Powers Report, one per line (check spellings). The cleaner already uses LJM, LJM1, LJM2, Raptor, Talon, Timberwolf, Porcupine, Bobcat, Chewco, Rhythms, JEDI; add any others.
+- [ ] `lists/people.csv`: columns `name,email,role,side` (side = Enron, LJM, or both); note who has their own mailbox in the corpus (`mailbox` column in the clean data)
+- [ ] `lists/terms.txt`: one term per line (credit capacity, equity loan, guarantee, restructure, quarter-end, 3 percent, ...)
+- [ ] With Duc Huy: check `results/step2_alias_review.csv` for the people in `people.csv`; add confirmed pairs to `lists/aliases.csv` (columns `alias,canonical`)
+- [ ] After adding deals or aliases, rerun `python scripts/03_clean_emails.py` and update the funnel log
+- **Done when:** lists are committed to the repo and posted in Teams
 
 ## Step 4: Network: find the SPE cohort (Sajeera)
+Input: `data/clean/emails_clean.parquet` (from Teams; columns listed in README). Use `sender_person` and `recipient_persons`.
 - [ ] Build the sender-to-recipient graph
 - [ ] Mark seed people from Nathan's list
 - [ ] Louvain community detection; pick the community with the most seeds
@@ -69,7 +80,8 @@ Run `scripts/02_export_emails.py`, then `scripts/03_clean_emails.py` (see README
 - **Done when:** cohort list and flags are handed to Andrew, count logged
 
 ## Step 5: Keyword ranking (Andrew)
-- [ ] Rank emails by the term lists (the server already scores with BM25)
+Input: `data/clean/emails_clean.parquet` (from Teams). Search `subject` + `body`.
+- [ ] Rank emails by the term lists with BM25 on the clean file (for example the `rank_bm25` package). The server's BM25 still includes the duplicates removed in step 2.
 - [ ] Read 20 random hits per word; drop words that mostly return noise
 - [ ] Keep emails that name an SPE or deal
 - **Done when:** candidate set saved, count logged
