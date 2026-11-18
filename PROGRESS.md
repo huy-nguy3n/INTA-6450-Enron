@@ -2,7 +2,7 @@
 
 **Due: Monday, Dec 7, 2026, 8:59 pm PST.** Target submit: Dec 7 by noon (buffer).
 
-Last updated: Wed Nov 18 (step 2 cleaning done, repo committed).
+Last updated: Wed Nov 18 (steps 0-2 done).
 
 This file is the source of truth. If it disagrees with the PDF plan (for example, step 2 moved from Nathan to Duc Huy), follow this file.
 Step numbers here (0-10) are the group's steps. The numbered lists on each person's page of the PDF plan are separate.
@@ -12,9 +12,9 @@ Status: ⬜ not started · 🟨 in progress · ✅ done
 
 | Step | Task | Owner | Needs | Deadline | Status |
 |---|---|---|---|---|---|
-| 0 | Test searches and topic decision | Duc Huy, all agree | - | Wed Nov 18 | 🟨 |
-| 1 | Shared setup (repo, Teams, funnel log) | Duc Huy | 0 | Wed Nov 18 | 🟨 |
-| 2 | Export and clean the emails | Duc Huy | 1 | Fri Nov 20 | 🟨 (spot-check left) |
+| 0 | Test searches and topic decision | Duc Huy, all agree | - | Wed Nov 18 | ✅ |
+| 1 | Shared setup (repo, Teams, funnel log) | Duc Huy | 0 | Wed Nov 18 | ✅ |
+| 2 | Export and clean the emails | Duc Huy | 1 | Fri Nov 20 | ✅ |
 | 3 | Deal, people and term lists | Nathan | 1 | Fri Nov 20 | ⬜ |
 | 4 | Network: find the SPE cohort | Sajeera | 2, 3 | Tue Nov 24 | ⬜ |
 | 5 | Keyword ranking | Andrew | 2, 3 | Tue Nov 24 | ⬜ |
@@ -33,18 +33,18 @@ While waiting, prep the next step: Sajeera and Andrew write code on a sample, Du
 ## Step 0: Test searches and topic decision (Duc Huy, all agree)
 - [x] Run `scripts/01_feasibility_search.py`
 - [x] Result: SPE terms return real deal emails; California "Death Star" returns only a cafeteria newsletter. Go with SPE.
-- [ ] Post results in Teams
-- [ ] Everyone agrees on the definition below
+- [x] Post results in Teams (Nov 18 update)
+- [x] Definition posted for the group to confirm (Nov 18 update)
 
 > **Definition:** an email counts only if (1) it is about a specific SPE transaction (LJM1, LJM2, the Raptors such as Talon, Timberwolf, Porcupine, Bobcat, or Chewco and Rhythms), and (2) it shows the goal was the accounting result (keeping debt or losses off the books, or booking earnings) rather than moving real economic risk to an outside party. An Enron insider on both sides of the deal is a strong sign.
 
 ## Step 1: Shared setup (Duc Huy)
 - [x] Commit the repo (scripts, docs, tracker, results; `data/` stays out of git)
-- [ ] Push to GitHub (repo is private)
-- [ ] Add Sajeera, Andrew, Nathan as GitHub collaborators
-- [ ] Upload `data/clean/emails_clean.parquet` (313 MB) to Teams files
-- [ ] Everyone clones the repo and runs the setup in `README.md`
-- [ ] Pin the due date and step deadlines in Teams
+- [x] Push to GitHub (repo is private)
+- [x] Add Sajeera, Andrew, Nathan as GitHub collaborators
+- [x] Upload `data/clean/emails_clean.parquet` (313 MB) to Teams files
+- [x] Repo link and setup steps (`README.md`) sent to everyone
+- [x] Due date and step deadlines posted in Teams
 
 ## Step 2: Export and clean the emails (Duc Huy)
 Run `scripts/02_export_emails.py`, then `scripts/03_clean_emails.py` (see README).
@@ -52,12 +52,13 @@ Run `scripts/02_export_emails.py`, then `scripts/03_clean_emails.py` (see README
 - [x] Remove duplicates (same email appears in several folders), plus near-duplicates from time zone shifts
 - [x] Strip quoted replies (`body_new`; full `body` kept for forwarded evidence)
 - [x] Drop bad dates, mass emails (more than 25 recipients), newsletters; emails naming an SPE deal are always kept
-- [ ] Spot-check `results/step2_dropped_sample.csv` (fill in `relevant_yes_no`)
+- [x] Spot-check: 0 of 100 randomly sampled dropped emails were SPE-related (`results/step2_dropped_sample.csv`; 7 used words like "hedge" or "equity" in a trading or utility sense, noted in the file)
 - [x] Merge middle-initial address variants automatically
-- [ ] Confirm aliases for SPE people once step 3's people list exists (`results/step2_alias_review.csv` -> `lists/aliases.csv`)
+- [x] Aliases for the key SPE people confirmed in `lists/aliases.csv` (Skilling, Lay, McMahon, Kaminski, Shackleton, Schuler, Derrick, Whalley, Gibner, Port); 182 address variants merged in total
 - [x] Keep June 1999 - Dec 2001 (2002 SPE emails saved in `results/step2_spe_after_window.csv`)
 - [x] Log every count in the funnel log below
 - [x] Run on the real data: 517,401 -> 206,607 clean emails (529 name an LJM, Raptor, Talon or Chewco deal)
+- [x] Finding for steps 3-4: Fastow, Glisan, Kopper, Causey and McMahon have **no mailbox** in the corpus. Their emails appear only in others' mailboxes, mainly `buy-r` (Rick Buy, Chief Risk Officer), `lay-k`, `skilling-j`, `whalley-g`/`whalley-l`, `kaminski-v` and `shackleton-s`.
 - **Done when:** clean file is shared and counts are logged
 
 ## Step 3: Deal, people and term lists (Nathan)
@@ -65,7 +66,7 @@ Save these exact file names, since the scripts read them:
 - [ ] `lists/deals.txt`: deal and vehicle names from the Powers Report, one per line (check spellings). The cleaner already uses LJM, LJM1, LJM2, Raptor, Talon, Timberwolf, Porcupine, Bobcat, Chewco, Rhythms, JEDI; add any others.
 - [ ] `lists/people.csv`: columns `name,email,role,side` (side = Enron, LJM, or both); note who has their own mailbox in the corpus (`mailbox` column in the clean data)
 - [ ] `lists/terms.txt`: one term per line (credit capacity, equity loan, guarantee, restructure, quarter-end, 3 percent, ...)
-- [ ] With Duc Huy: check `results/step2_alias_review.csv` for the people in `people.csv`; add confirmed pairs to `lists/aliases.csv` (columns `alias,canonical`)
+- [ ] Aliases for the main SPE people are already in `lists/aliases.csv`; add pairs only for anyone else in `people.csv` (see `results/step2_alias_review.csv`)
 - [ ] After adding deals or aliases, rerun `python scripts/03_clean_emails.py` and update the funnel log
 - **Done when:** lists are committed to the repo and posted in Teams
 

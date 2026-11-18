@@ -236,8 +236,14 @@ def main():
     print(f"     kept {int(kept_for_deal.sum()):,} that would have been dropped because they name an SPE deal")
     RES.mkdir(exist_ok=True)
     sample = dropped.sample(min(100, len(dropped)), random_state=SEED)
-    sample[["id", "date", "sender", "n_recipients", "subject", "reason"]].assign(
-        relevant_yes_no="").to_csv(RES / "step2_dropped_sample.csv", index=False)
+    sample = sample[["id", "date", "sender", "n_recipients", "subject", "reason"]].assign(relevant_yes_no="", note="")
+    spot = RES / "step2_dropped_sample.csv"
+    if spot.exists():  # keep labels already filled in by hand
+        old = pd.read_csv(spot, dtype=str).fillna("")
+        for col in ("relevant_yes_no", "note"):
+            if col in old.columns:
+                sample[col] = sample["id"].map(dict(zip(old["id"], old[col]))).fillna("")
+    sample.to_csv(spot, index=False)
 
     # 5. Merge each person's address variants
     amap = build_alias_map(set(df["sender"]) | {a for lst in df["all_addrs"] for a in lst})

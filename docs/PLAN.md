@@ -17,6 +17,12 @@ SPE terms return real deal emails (LJM 821 hits, Raptor 773, LJM2 286, Chewco 19
 Raptor position reports showing negative credit capacity and lawyers questioning swap transfers between
 Raptor vehicles. The backup topic failed: "Death Star" has 7 hits, all a cafeteria newsletter.
 
+## What the data looks like (step 2)
+- 517,401 emails -> 206,607 after cleaning (see the funnel log in `../PROGRESS.md`).
+- The SPE principals (Fastow, Glisan, Kopper, Causey, McMahon) have no mailbox of their own. Their emails survive only
+  in other people's mailboxes, mainly Rick Buy (Chief Risk Officer, an approver of LJM deals), Lay, Skilling, Whalley,
+  Kaminski (research, valued the Raptors) and Sara Shackleton (legal). The network step must work from these.
+
 ## Signs of wrongdoing
 | Sign | What it looks like in email | Business as usual look-alike |
 |---|---|---|
