@@ -1,5 +1,10 @@
 # Course server runs Elasticsearch 7.16.2, so the client must be 7.x
 elasticsearch>=7.16,<8
-pandas
-pyarrow
+# Pinned so step 6 also runs on Intel Macs, where PyTorch stops at 2.2
+# (newer transformers needs PyTorch 2.6+, and PyTorch 2.2 needs numpy 1.x)
+pandas<3
+numpy<2
+pyarrow==17.0.0
 tqdm
+sentence-transformers==3.0.1
+transformers==4.44.2

@@ -1,0 +1,5 @@
+step,what,emails_in,emails_out
+6a,Step 5 candidates scored against the 9 signs,548,548
+6b,"Set aside emails sent on or after Oct 16, 2001 (after-the-fact)",548,448
+6c,SPE mention plus 2+ signs (avoidance = half a sign; sign = top 5%),448,45
+6d,Grouped into threads,45,32

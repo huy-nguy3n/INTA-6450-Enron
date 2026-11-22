@@ -9,7 +9,9 @@ What it does
    Exception found by reading 20 random hits: "Rhythms" on its own is mostly noise (circadian rhythms,
    @rhythms.net addresses, telecom newsletters, Enron's restricted-stock list). An email that names no
    other deal counts only if it uses "Rhythms" for Enron's Rhythms shares or their hedge
-   ("Rhythms stock", "Rhythms sale", "Rhythms hedge", ...).
+   ("Rhythms stock", "Rhythms sale", "Rhythms hedge", ...). Two more false matches found in step 6 review
+   are blanked out before matching: "Raptor Center" (a bird sanctuary) and "Pronghorn I/C" (a pipeline
+   interconnect building, not the Raptor company Pronghorn I).
 2. Drops after-the-fact emails, which the definition puts out of scope: news digests and forwarded
    articles (subject words like "Enron Mentions", or the body cites a news outlet or a copyright line),
    and the Oct-Nov 2001 document-preservation notices that list every LJM deal by name. Saved to
@@ -52,6 +54,10 @@ SAMPLES_PER_TERM = 20
 # "Rhythms" alone counts only when it means Enron's Rhythms shares or the LJM1 hedge on them.
 RHYTHMS_SENSE = re.compile(
     r"(?<![@.\w])Rhythms\s+(?:stock|shares?|position|hedge|sales?|investment|warrants?|restriction)", re.I)
+
+# Known false matches, found in step 6 review: a bird sanctuary and a pipeline interconnect building.
+# They are blanked out before deal matching only.
+FALSE_MATCH = re.compile(r"Raptor\s+Cent(?:er|re)|Pronghorn\s+I/C", re.I)
 
 # After-the-fact emails (out of scope by the definition).
 NEWS_SUBJECT = re.compile(
@@ -104,9 +110,10 @@ def main():
 
     # 1. Names a deal
     deal_rx = {d: counts.deal_rx(d) for d in deals}
-    raw_hits = [[d for d, rx in deal_rx.items() if d.lower() in low and rx.search(t)]
-                for t, low in zip(text, lows)]
-    n_named = sum(bool(h) for h in raw_hits)
+    dtext = [FALSE_MATCH.sub(" ", t) for t in text]
+    n_named = sum(1 for t, low in zip(text, lows) if any(d.lower() in low and rx.search(t)
+                                                          for d, rx in deal_rx.items()))
+    raw_hits = [[d for d, rx in deal_rx.items() if d.lower() in t.lower() and rx.search(t)] for t in dtext]
     hits = [[] if h == ["Rhythms"] and not RHYTHMS_SENSE.search(t) else h for h, t in zip(raw_hits, text)]
     df["deals"] = hits
     named = [i for i, h in enumerate(hits) if h]
@@ -183,10 +190,10 @@ def main():
     stats.sort_values("emails_in_candidates", ascending=False).to_csv(RES / "step5_term_stats.csv", index=False)
     pd.DataFrame(samples).to_csv(RES / "step5_term_samples.csv", index=False)
 
-    n_rhythms = n_named - len(named)
     funnel = pd.DataFrame([
         ("5a", "Name an SPE vehicle or deal (same match as step 3)", n_all, n_named),
-        ("5b", "Drop bare 'Rhythms' noise (no other deal, not about Enron's Rhythms shares or hedge)",
+        ("5b", "Drop false matches: bare 'Rhythms' (not Enron's Rhythms shares or hedge), 'Raptor Center', "
+               "'Pronghorn I/C'",
          n_named, len(named)),
         ("5c", "Drop after-the-fact emails: news, forwarded articles, document-preservation notices",
          len(named), len(cand)),
@@ -196,7 +203,7 @@ def main():
     funnel.to_csv(RES / "funnel_step5.csv", index=False)
 
     print(funnel.to_string(index=False))
-    print(f"bare-Rhythms dropped: {n_rhythms} | after-the-fact dropped: {len(gone)} "
+    print(f"false matches dropped: {n_named - len(named)} | after-the-fact dropped: {len(gone)} "
           f"({gone['reason'].value_counts().to_dict()})")
     print(f"terms scored: {len(all_terms) - len(dropped & set(all_terms))} of {len(all_terms)} | "
           f"avg email length {avgdl:.0f} words | {time.time() - t0:.0f}s")

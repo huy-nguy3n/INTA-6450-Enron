@@ -14,4 +14,5 @@ Cite in one style (MLA or APA). Add any new source here with what it was used fo
 | Freeman (1977), betweenness centrality | Hidden actors in the network | https://doi.org/10.2307/3033543 |
 | Robertson & Zaragoza (2009), BM25 | Keyword ranking | https://www.staff.city.ac.uk/~sbrp622/papers/foundations_bm25_review.pdf |
 | Reimers & Gurevych (2019), Sentence-BERT | Embedding search | https://doi.org/10.18653/v1/D19-1410 |
+| Herdman, SEC testimony on Enron (Dec 12, 2001), Appendix A | Oct 16, 2001 announcement ($1.01B Q3 charge; $1.2B equity reduction tied to LJM2 entities), used as the step 6 after-the-fact cut-off | https://www.sec.gov/news/testimony/121201tsrkh.htm |
 | Wikipedia, Enron Corpus | Dataset background | https://en.wikipedia.org/wiki/Enron_Corpus |

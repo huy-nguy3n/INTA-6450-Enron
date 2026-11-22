@@ -18,7 +18,7 @@ Status: ⬜ not started · 🟨 in progress · ✅ done
 | 3 | Deal, people and term lists | Nathan | 1 | Fri Nov 20 | ✅ |
 | 4 | Network: find the SPE cohort | Sajeera | 2, 3 | Tue Nov 24 | ⬜ |
 | 5 | Keyword ranking | Andrew | 2, 3 | Tue Nov 24 | ✅ |
-| 6 | Sign scoring and combining | Andrew | 4, 5 | Mon Nov 30 | 🟨 |
+| 6 | Sign scoring and combining | Andrew | 4, 5 | Mon Nov 30 | ✅ (rerun when step 4 lands) |
 | 7 | Validation and threshold tuning | Duc Huy, Andrew | 6 | Wed Dec 2 | ⬜ |
 | 8 | Pick the final 5-8 emails | Duc Huy, second reviewer | 7 | Thu Dec 3 | ⬜ |
 | 9 | Email analysis and paper sections | All | 8 | Sat Dec 5 | ⬜ |
@@ -89,17 +89,19 @@ Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo; columns listed
 Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo). Search `subject` + `body`.
 - [x] Rank emails by the term lists with BM25 on the clean file. `scripts/05_keyword_ranking.py` computes BM25 itself (same formula and settings as Elasticsearch: k1 1.2, b 0.75; idf from all 206,607 clean emails) so multi-word terms count as phrases; no new package needed. About 1-2 min.
 - [x] Read 20 random hits per word; dropped 10 terms that mostly return noise (reasons in `lists/step5_dropped_terms.txt`)
-- [x] Keep emails that name an SPE or deal: 737 (same as step 3). Bare "Rhythms" with no other deal was mostly noise (15 of 20 read), so it now counts only for Enron's Rhythms shares or hedge: 703
-- [x] Dropped 146 after-the-fact emails (news digests, forwarded articles, Oct-Nov 2001 document-preservation notices), which the definition excludes; all subjects read, list in `results/step5_after_the_fact.csv`: **557 candidates**
+- [x] Keep emails that name an SPE or deal: 737 (same as step 3). Bare "Rhythms" with no other deal was mostly noise (15 of 20 read), so it now counts only for Enron's Rhythms shares or hedge; "Raptor Center" (bird sanctuary) and "Pronghorn I/C" (pipeline building) were also false matches: 694
+- [x] Dropped 146 after-the-fact emails (news digests, forwarded articles, Oct-Nov 2001 document-preservation notices), which the definition excludes; all subjects read, list in `results/step5_after_the_fact.csv`: **548 candidates**
 - [x] Notes on every judgment call: `results/step5_review_notes.md`
-- **Done when:** candidate set saved, count logged. Saved: `results/step5_candidates.parquet` (557, ranked; input for step 6), readable top 100 in `results/step5_candidates_top100.csv`
+- **Done when:** candidate set saved, count logged. Saved: `results/step5_candidates.parquet` (548, ranked; input for step 6), readable top 100 in `results/step5_candidates_top100.csv`
 
 ## Step 6: Sign scoring and combining (Andrew)
 - [x] Write a description of each sign (Andrew, Nov 18) -> `docs/SIGN_DESCRIPTIONS.md`
-- [ ] Embed emails and sign descriptions; score each email against each sign
-- [ ] Mark a sign present when an email is in the top 5% for it
-- [ ] Combine: SPE mention plus at least 2 other signs, bonus for cohort or "both sides"
-- **Done when:** ranked list of threads saved, count logged
+- [x] Embed emails and sign descriptions; score each email against each sign. `scripts/06_sign_scoring.py`, model all-mpnet-base-v2; each email split into ~120-word passages, score = best passage. Full sign descriptions in `lists/sign_descriptions.csv`. First run ~17 min on an Intel Mac, then cached (`data/cache/`, git-ignored): reruns ~20 s
+- [x] Set aside emails from Oct 16, 2001 on (Enron's Q3 charge and LJM2 equity-reduction announcement; source in `docs/SOURCES.md`). In a first run they took 29 of 52 passing spots with all-employee notices, SEC-inquiry memos and analyst calls. Kept for reference in `results/step6_after_disclosure.csv`
+- [x] Mark a sign present when an email is in the top 5% for it (cut-offs from in-scope emails: `results/step6_thresholds.csv`)
+- [x] Combine: SPE mention plus at least 2 other signs (avoidance = half). Cohort / "both sides" bonus is coded but waits for step 4 files `results/step4_cohort.csv` (column `person`) and `results/step4_both_sides.csv` (column `id`); rerun step 6 after they land (~20 s)
+- [x] Notes and caveats for step 7: `results/step6_review_notes.md`
+- **Done when:** ranked list of threads saved, count logged. Saved: `results/step6_passing_emails.csv` (45 emails, with the matching passage for each sign) and `results/step6_top_threads.csv` (32 threads)
 
 ## Step 7: Validation and threshold tuning (Duc Huy, Andrew)
 - [ ] Duc Huy: build known-suspicious threads (Powers Report dates; leads already found: Dec 2000 Raptor credit-capacity reports, Feb 2001 Raptor 2 to Raptor 4 swap transfer) and known-routine ones
@@ -141,8 +143,10 @@ Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo). Search `subje
 | 3 | Rerun with step 3 aliases and deal list (Nov 21): funnel unchanged; 203 address variants merged (was 182) | 517,401 | 206,607 | Nathan |
 | 4 | Cohort emails | | | Sajeera |
 | 5a | Name an SPE vehicle or deal | 206,607 | 737 | Andrew |
-| 5b | Drop bare "Rhythms" noise | 737 | 703 | Andrew |
-| 5c | Drop news, forwarded articles, document-preservation notices | 703 | 557 | Andrew |
-| 6 | 2 or more signs | | | Andrew |
+| 5b | Drop false matches (bare "Rhythms", "Raptor Center", "Pronghorn I/C") | 737 | 694 | Andrew |
+| 5c | Drop news, forwarded articles, document-preservation notices | 694 | 548 | Andrew |
+| 6b | Set aside emails sent on or after Oct 16, 2001 (after-the-fact) | 548 | 448 | Andrew |
+| 6c | SPE mention plus 2+ signs (sign = top 5%; avoidance = half) | 448 | 45 | Andrew |
+| 6d | Grouped into threads | 45 | 32 | Andrew |
 | 7 | Top threads after tuning | | 50 | Andrew |
 | 8 | Final emails | | 5-8 | Duc Huy |

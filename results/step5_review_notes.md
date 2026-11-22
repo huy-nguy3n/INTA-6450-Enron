@@ -16,6 +16,10 @@ were checked by reading 20 random hits each.
   Rule: an email that names no other deal counts only when it says "Rhythms stock", "Rhythms sale",
   "Rhythms hedge" and similar (Enron's Rhythms shares, which LJM1 hedged). This removed 34 emails and
   kept Sara Shackleton's March 2000 emails about selling the Rhythms stock.
+- **Two more false matches, found while reviewing step 6:** "Raptor Center" (a bird sanctuary, in an
+  email arranging lunch) and "Pronghorn I/C" (an EOG pipeline interconnect building, not the Raptor company
+  Pronghorn I). Both phrases are blanked out before deal matching. Together with Rhythms, 43 emails dropped.
+  Note for step 3 (Nathan): the cleaner and `04_list_counts.py` may want the same rule.
 
 ## 2. After-the-fact emails (out of scope by the definition)
 
@@ -37,8 +41,8 @@ Borderline terms that were kept: "hedging" and "Andersen" (about half on-topic),
 
 ## 4. Result
 
-557 candidate emails, ranked by BM25 (`results/step5_candidates.parquet`; readable top 100 in
-`results/step5_candidates_top100.csv`). All 557 go to step 6; 201 of them contain at least one kept
+548 candidate emails, ranked by BM25 (`results/step5_candidates.parquet`; readable top 100 in
+`results/step5_candidates_top100.csv`). All 548 go to step 6; 201 of them contain at least one kept
 search term. The top of the list is dominated by Raptor hedge and restructuring threads
 (TNPC warrants, Raptor restructuring, Raptor position reports, Kaminski's Raptor valuation emails),
 which is what the definition targets. A high BM25 score only means the email uses many rare

@@ -6,3 +6,4 @@ data/raw/
 data/clean/*.parquet
 *.zip
 .DS_Store
+data/cache/
