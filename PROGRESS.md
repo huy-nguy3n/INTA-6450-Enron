@@ -2,7 +2,7 @@
 
 **Due: Monday, Dec 7, 2026, 8:59 pm PST.** Target submit: Dec 7 by noon (buffer).
 
-Last updated: Wed Nov 18 (steps 0-2 done).
+Last updated: Sat Nov 21 (steps 0-2 done; step 3 lists drafted and aliases rerun; in review on branch nathan/step3-lists).
 
 This file is the source of truth. If it disagrees with the PDF plan (for example, step 2 moved from Nathan to Duc Huy), follow this file.
 Step numbers here (0-10) are the group's steps. The numbered lists on each person's page of the PDF plan are separate.
@@ -15,7 +15,7 @@ Status: ⬜ not started · 🟨 in progress · ✅ done
 | 0 | Test searches and topic decision | Duc Huy, all agree | - | Wed Nov 18 | ✅ |
 | 1 | Shared setup (repo, Teams, funnel log) | Duc Huy | 0 | Wed Nov 18 | ✅ |
 | 2 | Export and clean the emails | Duc Huy | 1 | Fri Nov 20 | ✅ |
-| 3 | Deal, people and term lists | Nathan | 1 | Fri Nov 20 | ⬜ |
+| 3 | Deal, people and term lists | Nathan | 1 | Fri Nov 20 | ✅ |
 | 4 | Network: find the SPE cohort | Sajeera | 2, 3 | Tue Nov 24 | ⬜ |
 | 5 | Keyword ranking | Andrew | 2, 3 | Tue Nov 24 | ⬜ |
 | 6 | Sign scoring and combining | Andrew | 4, 5 | Mon Nov 30 | 🟨 |
@@ -63,11 +63,16 @@ Run `scripts/02_export_emails.py`, then `scripts/03_clean_emails.py` (see README
 
 ## Step 3: Deal, people and term lists (Nathan)
 Save these exact file names, since the scripts read them:
-- [ ] `lists/deals.txt`: deal and vehicle names from the Powers Report, one per line (check spellings). The cleaner already uses LJM, LJM1, LJM2, Raptor, Talon, Timberwolf, Porcupine, Bobcat, Chewco, Rhythms, JEDI; add any others.
-- [ ] `lists/people.csv`: columns `name,email,role,side` (side = Enron, LJM, or both); note who has their own mailbox in the corpus (`mailbox` column in the clean data)
-- [ ] `lists/terms.txt`: one term per line (credit capacity, equity loan, guarantee, restructure, quarter-end, 3 percent, ...)
-- [ ] Aliases for the main SPE people are already in `lists/aliases.csv`; add pairs only for anyone else in `people.csv` (see `results/step2_alias_review.csv`)
-- [ ] After adding deals or aliases, rerun `python scripts/03_clean_emails.py` and update the funnel log
+- [x] `lists/deals.txt`: deal and vehicle names from the Powers Report, one per line (check spellings). The cleaner already uses LJM, LJM1, LJM2, Raptor, Talon, Timberwolf, Porcupine, Bobcat, Chewco, Rhythms, JEDI; add any others.
+- [x] `lists/people.csv`: columns `name,email,role,side` (side = Enron, LJM, or both); note who has their own mailbox in the corpus (`mailbox` column in the clean data)
+- [x] `lists/terms.txt`: one term per line (credit capacity, equity loan, guarantee, restructure, quarter-end, 3 percent, ...)
+- [x] Aliases for the main SPE people are already in `lists/aliases.csv`; add pairs only for anyone else in `people.csv` (see `results/step2_alias_review.csv`)
+- [x] After adding deals or aliases, rerun `python scripts/03_clean_emails.py` and update the funnel log
+- [x] Lists drafted Nov 21 (Nathan): `deals.txt` 22 names, `people.csv` 36 people (+ `mailbox` column), `terms.txt` 66 terms. Counts: `python scripts/04_list_counts.py` -> `results/step3_list_counts.csv` (about 6 s); rejected names and terms with their counts are in `deals.txt` comments and `results/step3_term_counts.csv`
+- [x] **Alias decision (Nathan, Nov 21):** added 22 pairs to `lists/aliases.csv`: `klay@enron.com` -> Kenneth Lay (311 emails, 300 in `lay-k`); `lance.schuler-legal@` and `schuler.lance-legal@` -> Lance Schuler; Fastow (`andrew.fastow@ljminvestments.com`, `andrew.s.fastow@`, `s..fastow@`, `andy.fastow@`); Causey (`rcausey@`); Buy (`rbuy@`, `rbuy@ect.enron.com`, `richard.buy@`); McMahon (`jmcmahon@`, `jeffery.mcmahon@`); Gibner (`sgibner@`, `sgibner@ect.enron.com`, `stinson_gibner@`); `kevin.howard@enron.net`; `ssefton@enron.co.uk`; `lmellencamp@`; `mintz.jordan@`; `gwhalley@`; `jim.derrick@`. **Deliberately not merged:** `vkaminski@aol.com` (Kaminski's personal account, 2,236 address occurrences; a personal account, and merging it would change his counts and network weight a lot). Takes effect only after the cleaner rerun.
+- [x] **"Raptors" moved from `deals.txt` to `terms.txt` (Nov 21):** as a deal name it matches the Toronto Raptors and made the cleaner keep 9 fantasy-basketball newsletters (Commissioner.COM E-Reports). Of the 17 emails only "Raptors" catches, 11 are sports and 6 are Kaminski's Feb-Mar 2001 Raptor valuation emails; those 6 stay in the data (not mass emails) and the term search finds them.
+- [x] **Rerun Nov 21 (Nathan's machine):** raw re-exported from the course server (517,401, same as before). With the old lists the cleaner reproduces the committed data exactly. With the step 3 lists the funnel is unchanged (517,401 -> 206,607, same email IDs and text); only the person fields change: 203 address variants merged (was 182), 20 senders and the recipients of 483 emails remapped (Lay 1,301 -> 1,607 emails, Lance Schuler 174 -> 315). Deal-name exemption: 34 kept (32 inside the window). Backup of the previous clean data and results: `data/raw/backup_pre_alias/` (git-ignored). `04_list_counts.py`: 737 emails name a deal (734 with the built-in names only).
+- [x] **Checked against the Powers Report (Nov 21):** all active deal names appear in it except Grizzly I and Roadrunner I (from the emails). Roles confirmed (Southampton Place partners: Glisan, Mordaunt, Lynn, Yaeger Patel, Hinds; Trushar Patel worked on the later Raptors); only Chris Loehr's title is unconfirmed. Added William Dodson (Kopper's partner, Chewco; no address in the corpus). Correction: Powers ch. VI lists Cuiaba, ENA CLO, Nowa Sarzyna, MEGS, Yosemite and Backbone as LJM deals; they went into `terms.txt` (noisy as deal names), with Big River Funding, Little River Funding and Big Doe (0 real hits).
 - **Done when:** lists are committed to the repo and posted in Teams
 
 ## Step 4: Network: find the SPE cohort (Sajeera)
@@ -131,6 +136,7 @@ Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo). Search `subje
 | 2d | Remove near-duplicates (time zone shifts) | 253,877 | 246,050 | Duc Huy |
 | 2e | Drop mass emails, lists, newsletters (SPE deal emails kept) | 246,050 | 233,331 | Duc Huy |
 | 2f | Keep June 1999 - Dec 2001 | 233,331 | 206,607 | Duc Huy |
+| 3 | Rerun with step 3 aliases and deal list (Nov 21): funnel unchanged; 203 address variants merged (was 182) | 517,401 | 206,607 | Nathan |
 | 4 | Cohort emails | | | Sajeera |
 | 5 | SPE or deal name | | | Andrew |
 | 6 | 2 or more signs | | | Andrew |
