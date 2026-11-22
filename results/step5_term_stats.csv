@@ -1,0 +1,67 @@
+term,emails_all,emails_in_candidates,idf,status
+hedge,1621,32,4.85,kept
+warrants,296,31,6.55,kept
+losses,1681,27,4.81,kept
+unwind,307,25,6.51,kept
+derivative,791,20,5.56,kept
+related party,146,20,7.25,kept
+notional,582,17,5.87,kept
+hedges,439,15,6.15,kept
+off-balance-sheet,325,14,6.45,kept
+guarantee,2588,14,4.38,dropped
+year-end,1088,13,5.25,dropped
+Andersen,748,11,5.62,kept
+hedging,1037,11,5.29,kept
+credit capacity,32,9,8.76,kept
+Raptors,27,9,8.92,kept
+forward contract,106,9,7.57,kept
+quarter-end,51,8,8.3,kept
+collar,210,8,6.89,kept
+Enron stock,368,8,6.33,kept
+FAS 125,18,7,9.32,kept
+restructuring,1614,7,4.85,kept
+stock price,656,7,5.75,kept
+write-down,175,6,7.07,kept
+Enron shares,222,6,6.83,kept
+loan,1423,6,4.98,dropped
+guaranteed,1644,5,4.83,dropped
+total return swap,66,5,8.04,kept
+put option,139,4,7.3,kept
+3%,587,4,5.86,dropped
+end of the quarter,40,4,8.54,kept
+mark-to-market,352,4,6.37,dropped
+restructure,369,4,6.33,kept
+share price,345,3,6.39,kept
+outside investor,12,3,9.71,kept
+fair value,144,3,7.27,dropped
+carrying value,6,3,10.37,kept
+Cuiaba,192,3,6.98,kept
+writedown,48,2,8.36,kept
+accounting treatment,75,2,7.91,kept
+fairness opinion,7,2,10.22,kept
+conflict of interest,251,2,6.71,kept
+costless collar,19,2,9.27,kept
+Yosemite,82,2,7.83,kept
+MEGS,57,2,8.19,kept
+special purpose,94,2,7.69,dropped
+buy back,210,1,6.89,kept
+share settled,9,1,9.99,kept
+outside equity,5,1,10.53,kept
+Enron's stock,262,1,6.67,dropped
+make whole,8,1,10.1,kept
+cross guarantee,4,1,10.73,kept
+arm's length,38,1,8.59,kept
+repurchase,169,1,7.11,dropped
+Backbone,193,1,6.97,kept
+SPEs,21,1,9.17,kept
+3 percent,214,0,6.87,kept
+equity loan,18,0,9.32,kept
+infusion,168,0,7.11,kept
+early termination,246,0,6.73,kept
+buyback,224,0,6.82,kept
+impairment,51,0,8.3,kept
+Nowa Sarzyna,20,0,9.22,kept
+ENA CLO,17,0,9.38,kept
+Big River Funding,0,0,12.93,kept
+Little River Funding,0,0,12.93,kept
+Big Doe,1,0,11.83,kept

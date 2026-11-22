@@ -1,0 +1,105 @@
+rank,date,sender_person,subject,deals,terms,bm25
+1,2001-10-19,a..lee@enron.com,Follow up on TNPC meeting,Raptor,"warrants, unwind, FAS 125, writedown",42.872
+2,2000-09-22,randy.young@enron.com,"Re: Equity Hedges for CEG, CEG Rio and Gaspart LDCs",Raptor,"hedge, hedges, hedging, notional, warrants, unwind",42.463
+3,2001-10-22,a..lee@enron.com,FW: Follow up on TNPC meeting,Raptor,"warrants, unwind, FAS 125, writedown",39.362
+4,2000-09-22,scott.sefton@enron.com,"Equity Hedges for CEG, CEG Rio and Gaspart LDCs",Raptor,"hedge, hedges, hedging, notional, warrants",38.88
+5,2001-08-27,vince.kaminski@enron.com,FW: Meeting with Gordon on Raptor,Raptor,"credit capacity, notional, Enron stock, stock price, Raptors",38.823
+6,2001-07-18,kevin.garland@enron.com,Enron Principal Investments Update,"JEDI, Raptor","quarter-end, hedge, collar, costless collar, carrying value, losses",38.066
+7,2001-10-16,john.swafford@enron.com,FW: TNPC Warrants,"Grizzly I, Harrier I, Pronghorn I, Raptor, Roadrunner I","quarter-end, warrants, FAS 125, losses",34.258
+8,2001-10-17,john.swafford@enron.com,FW: TNPC Warrants,Raptor,"quarter-end, warrants, FAS 125, losses",34.036
+9,2001-03-09,mary.cook@enron.com,RE: Raptor restructuring,"JEDI, Raptor","credit capacity, restructuring, hedge, forward contract, Enron stock, Enron shares",33.639
+10,2001-03-12,sara.shackleton@enron.com,RE: Raptor restructuring,"JEDI, Raptor","credit capacity, restructuring, hedge, forward contract, Enron stock, Enron shares",32.953
+11,2001-01-03,ron.baker@enron.com,RE: Cross-Guarantees,"Bobcat, Raptor, Talon, Timberwolf","credit capacity, cross guarantee, FAS 125",31.505
+12,2001-08-22,vince.kaminski@enron.com,RE: Raptor Update,"Chewco, Raptor","hedges, collar, derivative, warrants, Raptors",31.481
+13,2001-08-22,vince.kaminski@enron.com,FW: Raptor Update,"Chewco, Raptor","hedges, collar, derivative, warrants, Raptors",31.193
+14,2001-10-22,ken.shulklapper@enron.com,FW:,"LJM2, LJM2 Co-Investment","derivative, notional, Enron stock, Enron shares, arm's length",28.259
+15,2001-03-16,richard.lydecker@enron.com,Hanover,"JEDI, Raptor","collar, costless collar, stock price",27.614
+16,2001-11-06,bradford.larson@enron.com,FW: Sale of JEDI II assets,JEDI,"outside equity, related party",25.936
+17,2000-08-31,james.ginty@enron.com,Re: Draft of Notice and draft of Memorandum of Understanding,"Harrier I, Talon","Enron shares, accounting treatment, losses",25.403
+18,2000-09-26,scott.sefton@enron.com,Re: URGENT -- Re: Papers for Raptor Meeting Tuesday,"LJM, Raptor","outside investor, hedges, hedging, derivative, notional, fairness opinion",25.142
+19,2000-03-22,sara.shackleton@enron.com,Quarter end transactions by Enron Corp.,Rhythms,"quarter-end, unwind",23.471
+20,2000-08-31,james.ginty@enron.com,Re: Draft of Notice and draft of Memorandum of Understanding,"Harrier I, Talon","Enron shares, accounting treatment, losses",23.363
+21,2000-06-15,carol.clair@enron.com,Raptor 2,Raptor,"quarter-end, fairness opinion",23.082
+22,2001-08-20,vince.kaminski@enron.com,FW: Pricing of restriction on Enron stock,Raptor,"forward contract, Enron stock, Andersen",22.566
+23,2000-05-11,david.delainey@enron.com,Re: Raptor,"JEDI, Raptor","restructuring, hedge, buy back",22.378
+24,2001-05-22,baker@enron.com,RE: Pricing of restriction on Enron stock,Raptor,"forward contract, Enron stock, Andersen",22.089
+25,2000-09-26,gordon.mckillop@enron.com,Re: URGENT -- Re: Papers for Raptor Meeting Tuesday,Raptor,"outside investor, hedges, hedging, derivative, notional",21.18
+26,2000-09-11,stuart.zisman@enron.com,Project Raptor - Private Hedge Candidates,Raptor,"hedge, hedges, derivative",20.179
+27,2000-11-22,ben.glisan@enron.com,Raptor Position Reports for 11/20/00,Raptor,"credit capacity, losses",19.931
+28,2001-11-27,vkaminski@aol.com,Fwd: FYI,"LJM, LJM Cayman, Raptor","hedge, collar, derivative, Enron shares, stock price, conflict of interest, off-balance-sheet, SPEs, losses, Raptors, Backbone",19.004
+29,2001-02-02,stinson.gibner@enron.com,Raptor Position Reports for 1/29/01,Raptor,"credit capacity, derivative, notional",18.963
+30,2001-10-19,john.swafford@enron.com,RE: Raptor Unwind Losses,Raptor,"unwind, losses",18.691
+31,2001-10-19,michelle.thompson@enron.com,FW: Raptor Unwind Losses,Raptor,"unwind, losses",18.569
+32,2001-06-22,scott.josey@enron.com,RE: Balance Sheet Review,JEDI,"warrants, off-balance-sheet, MEGS",18.324
+33,2001-02-22,richard.lydecker@enron.com,2001 Plan,Raptor,"hedge, carrying value",18.278
+34,2000-08-30,stuart.zisman@enron.com,Project Raptor - Warrants,Raptor,"hedge, warrants",17.956
+35,2001-10-19,john.swafford@enron.com,Raptor Unwind Losses,Raptor,"unwind, losses",17.595
+36,2001-10-19,michelle.thompson@enron.com,RE: Raptor Unwind Losses,Raptor,"unwind, losses",17.438
+37,2000-08-30,scott.sefton@enron.com,Raptor Hedges,"JEDI, Raptor, Talon","hedge, hedges",17.297
+38,2000-10-26,joel.ephross@enron.com,re:  Raptor I Share Settled Swap,"Raptor, Talon",share settled,17.116
+39,2000-08-30,andrea.reed@enron.com,Re: Raptor Hedges,"JEDI, Raptor, Talon","hedge, hedges",16.928
+40,2001-03-03,richard.lydecker@enron.com,Re: 2001 Plan,Raptor,"hedge, carrying value",16.23
+41,2000-08-18,sara.shackleton@enron.com,Raptor Questions,Raptor,"total return swap, share price",16.067
+42,2000-11-28,brad.alford@enron.com,11-28-00 EPG/ECP Transaction Update,JEDI,"restructuring, derivative, notional",16.053
+43,2000-11-07,mary.cook@enron.com,Merger of Raptor 2 and 3,"LJM, Porcupine, Raptor, Timberwolf","hedge, warrants, FAS 125",16.004
+44,2000-12-19,gordon.mckillop@enron.com,Raptor Position Reports for 12-18-00,Raptor,credit capacity,15.865
+45,2000-09-26,gordon.mckillop@enron.com,Re: URGENT -- Re: Papers for Raptor Meeting Tuesday,Raptor,"outside investor, hedges, hedging, derivative",15.838
+46,2001-04-03,richard.lydecker@enron.com,3Tec,Raptor,"restructure, warrants",15.465
+47,2000-10-19,sara.shackleton@enron.com,Raptor 2 hedge,Raptor,"hedge, hedges",15.387
+48,2001-08-29,vince.kaminski@enron.com,FW: Notes On Raptors,Raptor,Raptors,15.12
+49,2001-10-31,david.allan@enron.com,FW: JP Morgan Conference Call on Enron,LJM,"off-balance-sheet, Yosemite",15.023
+50,2000-09-12,mary.cook@enron.com,Project Raptor - Private Hedge Candidates,Raptor,"restructuring, hedge, hedges, derivative",14.803
+51,2001-02-20,linda.simmons@enron.com,"ENA Merchant Assets in Condor (Project Velocity) a/k/a Trutta (for
+ those of you who do not know, trutta is a kind of trout)",Raptor,"hedges, notional, stock price",14.622
+52,2001-10-22,rakesh.bharati@enron.com,FW: Note on Valuation,Raptor,"forward contract, Andersen",14.596
+53,2000-08-30,sara.shackleton@enron.com,Re: Project Raptor - Warrants,Raptor,"hedge, warrants",14.553
+54,2000-08-30,barton.clark@enron.com,Re: Project Raptor - Warrants,Raptor,"hedge, warrants",14.468
+55,2001-10-10,mary.fischer@enron.com,RE: Raptor unwind tax accounting,"Bobcat, Grizzley, Grizzly I, Harrier I, LJM, Porcupine, Pronghorn I, Raptor, Roadrunner I, Talon, Timberwlf","unwind, losses",14.421
+56,2001-10-22,vance.meyer@enron.com,Arthur Anderson Question,LJM2,"related party, Andersen",14.414
+57,2001-10-10,john.swafford@enron.com,RE: Raptor unwind tax accounting,"Bobcat, Grizzley, Grizzly I, Harrier I, LJM, Porcupine, Pronghorn I, Raptor, Roadrunner I, Talon, Timberwlf","unwind, losses",14.368
+58,2000-11-13,mary.cook@enron.com,EITF Issues,Talon,make whole,14.357
+59,2001-09-21,joel.ephross@enron.com,Raptor,"Bobcat, Grizzly I, Harrier I, LJM, Porcupine, Pronghorn I, Raptor, Roadrunner I, Talon, Timberwolf","end of the quarter, unwind",14.111
+60,2000-11-29,lisa.mellencamp@enron.com,11-28-00 EPG/ECP Transaction Update,JEDI,"restructuring, derivative, notional",13.614
+61,2000-09-18,gordon.mckillop@enron.com,Re: Raptor Swap deadline,"Chewco, Raptor, Talon","derivative, warrants",13.481
+62,2001-10-22,vince.kaminski@enron.com,FW: Note on Valuation,"LJM, Raptor","forward contract, Andersen",13.19
+63,2001-11-06,rakesh.bharati@enron.com,FW: Note on Valuation,"LJM, Raptor","forward contract, Andersen",13.142
+64,2001-11-27,carlos.sole@enron.com,Asset Purchase and Sale Agreement for MEGS Pipeline (Project Pluto),LJM,MEGS,12.954
+65,2001-11-06,vince.kaminski@enron.com,FW: Note on Valuation,"LJM, Raptor","forward contract, Andersen",12.935
+66,2001-03-21,gordon.mckillop@enron.com,Re: mariner,Raptor,credit capacity,12.874
+67,2001-10-09,john.swafford@enron.com,FW: Raptor unwind tax accounting,"Bobcat, Grizzley, Grizzly I, Harrier I, LJM, Porcupine, Pronghorn I, Raptor, Roadrunner I, Talon, Timberwlf","unwind, losses",12.721
+68,2001-10-22,vince.kaminski@enron.com,RE: Note on Valuation,"LJM, Raptor","forward contract, Andersen",12.693
+69,2001-11-08,chairman.ken@enron.com,SEC Information/Earnings Restatement,"Chewco, JEDI, LJM, LJM1","related party, off-balance-sheet",12.645
+70,2001-09-21,mary.cook@enron.com,RE: Raptor,"Bobcat, Grizzly I, Harrier I, LJM, Porcupine, Pronghorn I, Raptor, Roadrunner I, Talon, Timberwolf","end of the quarter, unwind",12.62
+71,2001-11-09,j..farmer@enron.com,FW: SEC Information/Earnings Restatement,"Chewco, JEDI, LJM, LJM1","related party, off-balance-sheet",12.325
+72,2001-08-14,sherron.watkins@enron.com,RE: portrac,Raptor,"unwind, write-down",12.253
+73,2001-02-20,kay.mann@enron.com,"ENA Merchant Assets in Condor (Project Velocity) a/k/a Trutta (for
+ those of you who do not know, trutta is a kind of trout)",Raptor,"hedges, notional, stock price",12.127
+74,2000-12-11,sally.beck@enron.com,Re: Catalytica Write-down,Raptor,write-down,12.097
+75,2001-09-21,joel.ephross@enron.com,RE: Raptor,"Bobcat, Grizzly I, Harrier I, LJM, Porcupine, Pronghorn I, Raptor, Roadrunner I, Talon, Timberwolf","end of the quarter, unwind",12.015
+76,2000-12-11,david.maxwell@enron.com,Catalytica Write-down,Raptor,write-down,11.935
+77,2000-09-27,sara.shackleton@enron.com,my schedule,Raptor,quarter-end,11.897
+78,2000-11-15,mary.cook@enron.com,Re: TNPC; Lockup Waiver Letter,Raptor,"derivative, warrants",11.669
+79,2001-10-22,no.address@enron.com,All-Employee Meeting,LJM,related party,11.552
+80,2001-06-07,a..hughes@enron.com,Quicksilver Resources,JEDI,"hedging, related party",11.474
+81,2000-09-26,mary.cook@enron.com,Raptor Processes Meeting,Raptor,quarter-end,11.267
+82,2001-10-24,cschwartz@velaw.com,FW: New Enron Case,LJM,"hedging, derivative",11.138
+83,2001-10-24,john.swafford@enron.com,FW: Cancellation of 6 Limited Liability Companies,"Bobcat, Grizzley, Grizzly I, Harrier I, Porcupine, Raptor, Roadrunner I, Talon, Timberwolf","warrants, unwind",11.113
+84,2000-08-30,mary.cook@enron.com,Raptor 1,Raptor,warrants,11.049
+85,2000-07-07,carol.clair@enron.com,Project Margaux and Raptor II,Raptor,quarter-end,10.998
+86,2000-09-19,mary.cook@enron.com,Re: Raptor Swap deadline,"Chewco, Raptor, Talon","derivative, warrants",10.971
+87,2001-06-08,james.derrick@enron.com,FW: Quicksilver Resources,JEDI,"hedging, related party",10.963
+88,2001-08-02,bridget.maronge@enron.com,Private Equity Transactions and LJM2 (From A Fastow),"LJM2, LJM2 Co-Investment",related party,10.865
+89,2000-09-19,sshackl@swbell.net,equity swap,Raptor,warrants,10.831
+90,2000-08-15,sara.shackleton@enron.com,"Re: Raptor:  Talon/Harrier/EBS Investments, L.L.C.","Harrier I, Raptor, Talon",total return swap,10.798
+91,2000-12-19,vince.kaminski@enron.com,Off-balance sheet Deal JEDI II,JEDI,off-balance-sheet,10.769
+92,2000-12-22,vince.kaminski@enron.com,Off-balance sheet Deal JEDI II,JEDI,off-balance-sheet,10.769
+93,2001-10-22,jennifer.thome@enron.com,Renewables call tomorrow - reschedule?,LJM,related party,10.72
+94,2000-09-17,mary.cook@enron.com,Progressive Raptors,Raptor,Raptors,10.702
+95,2000-09-17,mary.cook@enron.com,Enron Swap Project Raptor,Raptor,warrants,10.684
+96,2001-06-08,sherri.sera@enron.com,RE: Quicksilver Resources,JEDI,"hedging, related party",10.669
+97,2001-02-20,kay.mann@enron.com,"RE: ENA Merchant Assets in Condor (Project Velocity) a/k/a Trutta
+ (for those of you who do not know, trutta is a kind of trout)",Raptor,"hedges, notional, stock price",10.525
+98,2001-05-22,vince.kaminski@enron.com,FW: Pricing of restriction on Enron stock,Raptor,Enron stock,10.432
+99,2001-10-22,debra.davidson@enron.com,"TUESDAY 8 a.m. - Houston-based All-Employee Meeting Offered by
+ Videoconference in Mt. Hood and Mt. Adams",LJM,related party,10.408
+100,2001-10-22,richard.ring@enron.com,RE: Renewables call tomorrow - reschedule?,LJM,related party,10.363

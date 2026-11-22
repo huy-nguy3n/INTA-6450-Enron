@@ -1,0 +1,15 @@
+# Step 5: terms dropped from the BM25 score after reading up to 20 random hits each among the
+# step 5 candidates (news and document-preservation notices already removed). Nov 22, Andrew.
+# A term is dropped when most sampled hits use it in an unrelated sense or about an unrelated deal.
+# Dropped terms still appear in results/step5_term_stats.csv; they just add nothing to the score.
+# Format: term  # reason (hits read / of which on-topic)
+guarantee  # mostly "cannot guarantee the quality" and El Paso / vendor guarantees (14 read, 1 on-topic)
+guaranteed  # vendor shipment dates, retail ads, El Paso parent guarantee (6 read, 1 on-topic)
+loan  # file-room notices and project bridge loans, not SPE equity loans (6 read, 2 on-topic)
+year-end  # mostly 2002 analyst forecasts and stock-split boilerplate (13 read, 3 on-topic)
+3%  # leverage ratios and fees, not the 3% outside-equity rule (4 read, 0 on-topic)
+mark-to-market  # unrelated tax and broadband items (4 read, 1 on-topic)
+fair value  # JEDI and model-review boilerplate (3 read, 0 on-topic)
+Enron's stock  # only news-style commentary on the stock decline (3 read, 0 on-topic)
+repurchase  # Catalytica derivative repurchase, not an SPE buy-back (1 read, 0 on-topic)
+special purpose  # a brokerage "special purpose account" and a forwarded article (2 read, 0 on-topic)

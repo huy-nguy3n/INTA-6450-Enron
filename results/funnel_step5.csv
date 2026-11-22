@@ -1,0 +1,5 @@
+step,what,emails_in,emails_out
+5a,Name an SPE vehicle or deal (same match as step 3),206607,737
+5b,"Drop bare 'Rhythms' noise (no other deal, not about Enron's Rhythms shares or hedge)",737,703
+5c,"Drop after-the-fact emails: news, forwarded articles, document-preservation notices",703,557
+5d,(Info) candidates matching at least one kept search term (BM25 > 0),557,201

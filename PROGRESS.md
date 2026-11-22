@@ -17,7 +17,7 @@ Status: ⬜ not started · 🟨 in progress · ✅ done
 | 2 | Export and clean the emails | Duc Huy | 1 | Fri Nov 20 | ✅ |
 | 3 | Deal, people and term lists | Nathan | 1 | Fri Nov 20 | ✅ |
 | 4 | Network: find the SPE cohort | Sajeera | 2, 3 | Tue Nov 24 | ⬜ |
-| 5 | Keyword ranking | Andrew | 2, 3 | Tue Nov 24 | ⬜ |
+| 5 | Keyword ranking | Andrew | 2, 3 | Tue Nov 24 | ✅ |
 | 6 | Sign scoring and combining | Andrew | 4, 5 | Mon Nov 30 | 🟨 |
 | 7 | Validation and threshold tuning | Duc Huy, Andrew | 6 | Wed Dec 2 | ⬜ |
 | 8 | Pick the final 5-8 emails | Duc Huy, second reviewer | 7 | Thu Dec 3 | ⬜ |
@@ -87,10 +87,12 @@ Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo; columns listed
 
 ## Step 5: Keyword ranking (Andrew)
 Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo). Search `subject` + `body`.
-- [ ] Rank emails by the term lists with BM25 on the clean file (for example the `rank_bm25` package). The server's BM25 still includes the duplicates removed in step 2.
-- [ ] Read 20 random hits per word; drop words that mostly return noise
-- [ ] Keep emails that name an SPE or deal
-- **Done when:** candidate set saved, count logged
+- [x] Rank emails by the term lists with BM25 on the clean file. `scripts/05_keyword_ranking.py` computes BM25 itself (same formula and settings as Elasticsearch: k1 1.2, b 0.75; idf from all 206,607 clean emails) so multi-word terms count as phrases; no new package needed. About 1-2 min.
+- [x] Read 20 random hits per word; dropped 10 terms that mostly return noise (reasons in `lists/step5_dropped_terms.txt`)
+- [x] Keep emails that name an SPE or deal: 737 (same as step 3). Bare "Rhythms" with no other deal was mostly noise (15 of 20 read), so it now counts only for Enron's Rhythms shares or hedge: 703
+- [x] Dropped 146 after-the-fact emails (news digests, forwarded articles, Oct-Nov 2001 document-preservation notices), which the definition excludes; all subjects read, list in `results/step5_after_the_fact.csv`: **557 candidates**
+- [x] Notes on every judgment call: `results/step5_review_notes.md`
+- **Done when:** candidate set saved, count logged. Saved: `results/step5_candidates.parquet` (557, ranked; input for step 6), readable top 100 in `results/step5_candidates_top100.csv`
 
 ## Step 6: Sign scoring and combining (Andrew)
 - [x] Write a description of each sign (Andrew, Nov 18) -> `docs/SIGN_DESCRIPTIONS.md`
@@ -138,7 +140,9 @@ Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo). Search `subje
 | 2f | Keep June 1999 - Dec 2001 | 233,331 | 206,607 | Duc Huy |
 | 3 | Rerun with step 3 aliases and deal list (Nov 21): funnel unchanged; 203 address variants merged (was 182) | 517,401 | 206,607 | Nathan |
 | 4 | Cohort emails | | | Sajeera |
-| 5 | SPE or deal name | | | Andrew |
+| 5a | Name an SPE vehicle or deal | 206,607 | 737 | Andrew |
+| 5b | Drop bare "Rhythms" noise | 737 | 703 | Andrew |
+| 5c | Drop news, forwarded articles, document-preservation notices | 703 | 557 | Andrew |
 | 6 | 2 or more signs | | | Andrew |
 | 7 | Top threads after tuning | | 50 | Andrew |
 | 8 | Final emails | | 5-8 | Duc Huy |
