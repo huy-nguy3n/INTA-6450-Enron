@@ -1,0 +1,54 @@
+# SPE deal and vehicle names (step 3). One per line; lines starting with # are skipped.
+# 03_clean_emails.py adds these to its DEFAULT_DEALS and matches \b(name)\b, case-insensitive,
+# on subject + body. \bRaptor\b does not match the plural "Raptors".
+# Hit counts = clean emails (206,607) naming it in subject or body, checked Nov 21.
+# Sources: Powers Report; Enron's Nov 2001 litigation-hold email listing every "LJM Deal".
+# Spellings checked against the Powers Report text (Nov 21): every active name appears there except
+# Grizzly I and Roadrunner I, which come from the emails (Raptor II and IV Enron-side companies).
+#
+# LJM partnerships
+LJM
+LJM1
+LJM2
+LJM Cayman
+LJM2 Co-Investment
+Swap Sub
+Southampton Place
+# Chewco / JEDI
+Chewco
+JEDI
+# Rhythms hedge (LJM1); "Rythms" is the spelling in Enron's litigation-hold list
+Rhythms
+Rythms
+# Raptors. Raptor I-IV: LJM2-side vehicles Talon, Timberwolf, Porcupine, Bobcat;
+# Enron-side LLCs Harrier I, Grizzly I, Pronghorn I, Roadrunner I (Powers confirms Harrier = Enron's
+# subsidiary paired with Talon, Pronghorn = paired with Porcupine; Grizzly I and Roadrunner I are from the emails)
+Raptor
+# "Raptors" is NOT listed: it matches the Toronto Raptors (NBA tickets, fantasy-basketball newsletters).
+# As a deal name it made the cleaner keep 9 fantasy-basketball newsletters; of the 17 emails only "Raptors"
+# catches, 11 are sports and 6 are Kaminski's Feb-Mar 2001 Raptor valuation emails. Those 6 stay in the
+# data anyway (not mass emails), and "Raptors" is in lists/terms.txt so the term search finds them.
+Talon
+Timberwolf
+Timberwlf
+Porcupine
+Bobcat
+Harrier I
+Grizzly I
+Grizzley
+Pronghorn I
+Roadrunner I
+#
+# Left out as deal names (hits, % that also name LJM/Raptor/Chewco/Fastow/Kopper).
+# Correction (Nov 21): Powers ch. VI lists Cuiaba, ENA CLO, Nowa Sarzyna, MEGS, Yosemite and Backbone as
+# LJM transactions, so they ARE inside our definition. They are in lists/terms.txt instead of here because
+# as whole-word deal names they are noisy (power plant operations, network backbones) and would rescue
+# unrelated mass emails in the cleaner. Whitewing, Marlin and Osprey are not LJM deals and stay out.
+# Osprey 129 (57%), Whitewing 78 (54%), Marlin 188 (39%; Enron SPEs, not LJM deals; mostly Nov 2001 news)
+# Atlantic Water Trust 14 (71%), Marlin Water 48 (77%)
+# Nowa Sarzyna 20 (35%), Rawhide 41 (32%), Avici 42 (50%), Catalytica 112 (30%), Cuiaba 192 (8%)
+# Yosemite 82 (24%), Margaux 49 (2%), MEGS 57 (14%), Merlin 100 (17%), ENA CLO 17 (41%), Bob West 18 (39%)
+# Fishtail 7 (all in the litigation-hold email), TNPC 69 (26%), Condor 38 (18%)
+# Harrier 27, Grizzly 25, Pronghorn 40, Roadrunner 40 (without "I": birds, EOG project, RoadRunner ISP)
+# Backbone 193 (6%), Cortez 104 (7%), Blue Dog 226 (6%), Southampton 24 (0%), Braveheart 8 (0%)
+# Big River 2 (0%), Little River 2 (0%), Nahanni 0, Hawaii 125-0 45 (4%)
