@@ -8,3 +8,7 @@ pyarrow==17.0.0
 tqdm
 sentence-transformers==3.0.1
 transformers==4.44.2
+# Step 4 (network)
+networkx
+matplotlib
+adjustText

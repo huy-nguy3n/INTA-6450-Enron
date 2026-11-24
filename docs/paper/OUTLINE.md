@@ -10,10 +10,10 @@ process/methodology, email content, email analysis. The last two are a third of 
 | # | Section (required by the assignment) | Owner | Status | Length | Facts come from |
 |---|---|---|---|---|---|
 | 1 | Definition of wrongdoing (the reference point for everything after) | Duc Huy | to write | 1 p | `docs/PLAN.md`, Part 1 proposals |
-| 2 | Strategy overview: the funnel from 517,401 emails to 5, one paragraph per step | Sajeera (or Duc Huy if step 4 slips) | to write | 1-2 p | table below |
+| 2 | Strategy overview: the funnel from 517,401 emails to 5, one paragraph per step | Duc Huy | to write | 1-2 p | table below |
 | 3 | Data and cleaning (step 2) | Duc Huy | to write | 1-1.5 p | `PROGRESS.md` step 2, `results/funnel_step2.csv`, `results/step2_dropped_sample.csv` |
 | 4 | Lists and external sources (step 3) | Nathan | to write | 1 p | `lists/`, `results/step3_*`, `docs/SOURCES.md` |
-| 5 | Network method and chart (step 4) | Sajeera | **not started** | 1-2 p | step 4 outputs |
+| 5 | Network method and chart (step 4) | Duc Huy | to write | 1-2 p | `docs/paper/network_notes.md`, `results/step4_network.png` |
 | 6 | Text search and scoring (steps 5-6) | Andrew | drafted | 3 p | `docs/paper/text_search_and_scoring.md` |
 | 7 | Validation and selection (steps 7-8) | Duc Huy | to write | 1.5-2 p | `scripts/07_validation.py` docstring, `results/step7_sweep.csv`, `docs/SELECTION_CRITERIA.md`, `results/step8_selection.csv` |
 | 8 | The final emails and the analysis of each | Duc Huy | to write | 4-6 p | `docs/paper/final_emails_evidence.md` |
@@ -38,6 +38,7 @@ Report page that corroborates it. Analyze each email on its own (the rubric pena
 | 2d | Remove near-duplicates (time zone shifts) | 253,877 | 246,050 |
 | 2e | Drop mass emails, company-wide lists, newsletters (SPE deal emails always kept) | 246,050 | 233,331 |
 | 2f | Keep June 1999 - Dec 2001 | 233,331 | 206,607 |
+| 4 | Network: cohort of 362 people; 66,334 emails involve them (ranking bonus, nothing removed) | 206,607 | 206,607 |
 | 5a | Name an SPE vehicle or deal | 206,607 | 737 |
 | 5b | Drop false deal-name matches | 737 | 694 |
 | 5c | Drop after-the-fact news, articles, legal-hold notices | 694 | 548 |
@@ -46,4 +47,4 @@ Report page that corroborates it. Analyze each email on its own (the rubric pena
 | 7c | Grouped into threads for reading | 51 | 34 threads |
 | 8 | Read against written criteria; final emails | 34 threads | 5 |
 
-Step 4 (network) is not in the table yet; it adds a ranking bonus rather than removing emails.
+Step 4 removes nothing: it adds +0.5 to an email's ranking score if it involves the cohort and +0.5 if it is in a "both sides" thread.

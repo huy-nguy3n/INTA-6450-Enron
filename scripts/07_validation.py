@@ -29,6 +29,10 @@ the thresholds here does not rerun the embedding model.
    with the original label kept in the original_label column. Metrics use the checked labels.
    An email that fits two event windows counts once, under the first event.
 
+   Step 4 bonuses: if results/step4_cohort.csv and results/step4_both_sides.csv exist, they are applied here
+   (+0.5 each, as in step 6), so step 6 does not need to rerun its model. They change the ranking, not which
+   emails pass.
+
 3. Threshold sweep. For each TOP_PCT (sign present in the top X% of in-scope candidates) and MIN_SIGNS,
    recompute which emails pass, exactly as step 6 does. The choice rule, fixed before running:
      a) cover the most Powers Report events; then b) let through the fewest negatives;
@@ -144,6 +148,16 @@ def threads(passing):
 def main():
     s = pd.read_parquet(RES / "step6_sign_scores.parquet")
     s["subject"] = s["subject"].fillna("")
+    if (RES / "step4_cohort.csv").exists() and (RES / "step4_both_sides.csv").exists():
+        cohort = set(pd.read_csv(RES / "step4_cohort.csv")["person"])
+        both = set(pd.read_csv(RES / "step4_both_sides.csv")["id"])
+        e = pd.read_parquet(ROOT / "data" / "clean" / "emails_clean", columns=["id", "sender_person", "recipient_persons"],
+                            filters=[("id", "in", list(s["id"]))]).set_index("id")
+        s["in_cohort"] = [e.at[i, "sender_person"] in cohort or any(r in cohort for r in e.at[i, "recipient_persons"])
+                          for i in s["id"]]
+        s["both_sides"] = s["id"].isin(both)
+        print(f"Step 4 bonuses applied: {int(s[s.in_scope].in_cohort.sum())} in-scope candidates touch the cohort, "
+              f"{int(s[s.in_scope].both_sides.sum())} are in 'both sides' threads\n")
     val = build_validation_set(s)
     val.to_csv(LISTS / "validation_set.csv", index=False)
     print(val.groupby(["label", "event"]).size().to_string(), "\n")

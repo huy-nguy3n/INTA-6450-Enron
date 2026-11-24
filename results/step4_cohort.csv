@@ -1,0 +1,363 @@
+person,seed,side,role,community,betweenness,seed_contacts
+sara.shackleton@enron.com,True,Enron,ENA lawyer; Raptor documentation,135,0.29032,14
+jeff.skilling@enron.com,True,Enron,President/COO then CEO; signed LJM approvals,7,0.12225,9
+james.derrick@enron.com,True,Enron,General Counsel,7,0.06765,12
+rick.buy@enron.com,True,Enron,Chief Risk Officer; LJM deal approver,7,0.04403,18
+rex.rogers@enron.com,True,Enron,Associate General Counsel responsible for securities law (disclosure),7,0.03565,8
+greg.whalley@enron.com,True,Enron,President and COO from 2001,7,0.03439,13
+mary.cook@enron.com,True,Enron,ENA lawyer; Raptor documentation,135,0.00662,10
+lance.schuler@enron.com,True,Enron,"EWS/ENA legal, Houston",135,0.00156,13
+kristina.mordaunt@enron.com,True,both,"In-house lawyer (managing director and counsel, Enron Broadband); Southampton Place partner; fired Nov 2001",7,0.00139,10
+lisa.mellencamp@enron.com,True,Enron,Enron North America lawyer; Raptor documentation,135,0.00139,11
+jordan.mintz@enron.com,True,Enron,General Counsel of Enron Global Finance; questioned LJM controls,135,0.00114,11
+richard.causey@enron.com,True,Enron,Chief Accounting Officer; LJM deal approver,7,0.00104,13
+sherron.watkins@enron.com,True,Enron,VP Corporate Development; Aug 2001 letter on Raptors,7,0.00039,3
+wes.colwell@enron.com,True,Enron,Chief Accounting Officer of Enron North America / EWS,7,0.00028,7
+gordon.mckillop@enron.com,True,Enron,Prepared Raptor I derivative proposal sheets (title not stated in emails),135,0.00026,20
+scott.sefton@enron.com,True,Enron,General Counsel of Enron Global Finance before Mintz,135,0.00025,7
+david.port@enron.com,True,Enron,Risk Assessment and Control under Buy,7,0.00024,7
+jeffrey.mcmahon@enron.com,True,Enron,Treasurer to 2000 then CFO Oct 2001; raised LJM conflict concerns,7,2e-05,14
+ace.roman@ljminvestments.com,True,LJM,LJM Investments staff (ljminvestments.com address),17,0.0,0
+amy.flores@ljminvestments.com,True,LJM,LJM Investments staff (ljminvestments.com address),135,0.0,1
+andrew.fastow@enron.com,True,both,CFO; general partner of LJM1 and LJM2,7,0.0,9
+anne.yaeger@enron.com,True,both,Finance employee who assisted Fastow at LJM2; Southampton Place partner,135,0.0,3
+ben.glisan@enron.com,True,both,Treasurer (McMahon's successor); worked for Enron on LJM2 deals incl. Raptor; Southampton Place partner,7,0.0,12
+chris.loehr@enron.com,True,Enron,On Raptor I derivative paperwork (check: title not confirmed; not named in the Powers Report),135,0.0,3
+david.b.duncan@us.arthurandersen.com,True,Enron,"Arthur Andersen engagement partner for Enron (not John Duncan, the board's Executive Committee chair)",125,0.0,0
+kathy.lynn@enron.com,True,both,Finance VP; worked for LJM2 under the Enron-LJM2 services agreement; Southampton Place partner,175,0.0,0
+kenneth.lay@enron.com,True,Enron,Chairman and CEO,5,0.0,8
+kevin.howard@enron.com,True,Enron,"Enron Broadband finance; VP Finance and Transaction Support, Enron Global Services from Oct 2001",135,0.0,2
+michael.hinds@ljminvestments.com,True,LJM,LJM2 employee; Southampton Place partner,17,0.0,0
+michael.kopper@enron.com,True,both,Enron Global Finance MD; ran Chewco; LJM2 principal,397,0.0,2
+rodney.faldyn@enron.com,True,Enron,"Accounting (Azurix, then Chief Accounting Officer's staff); Raptor emails",7,0.0,7
+ryan.siurek@enron.com,True,Enron,"Accounting, Enron Global Finance; Raptor documentation",135,0.0,8
+stinson.gibner@enron.com,True,Enron,Research group (Kaminski); valuation work,125,0.0,5
+trushar.patel@enron.com,True,Enron,Global Finance; responsible for the later Raptors,6,0.0,2
+vince.kaminski@enron.com,True,Enron,Head of Research; objected to Rhythms and Raptor structures,125,0.0,14
+louise.kitchen@enron.com,False,,,7,0.47253,14
+mark.taylor@enron.com,False,,,135,0.40645,10
+tana.jones@enron.com,False,,,135,0.37242,7
+john.lavorato@enron.com,False,,,7,0.32439,12
+sally.beck@enron.com,False,,,7,0.21592,12
+david.delainey@enron.com,False,,,7,0.16972,14
+michelle.cash@enron.com,False,,,7,0.15551,11
+david.oxley@enron.com,False,,,7,0.14937,10
+elizabeth.sager@enron.com,False,,,135,0.08288,7
+sheila.glover@enron.com,False,,,135,0.06311,8
+marie.heard@enron.com,False,,,135,0.05077,2
+sylvia.hu@enron.com,False,,,7,0.04227,5
+carol.clair@enron.com,False,,,135,0.04104,9
+chris.abel@enron.com,False,,,7,0.03554,8
+mark.haedicke@enron.com,False,,,135,0.02722,12
+shona.wilson@enron.com,False,,,7,0.02577,7
+kenneth.thibodeaux@enron.com,False,,,7,0.0255,6
+zhiyong.wei@enron.com,False,,,7,0.02495,2
+mark.greenberg@enron.com,False,,,135,0.02385,5
+andy.zipper@enron.com,False,,,135,0.02371,4
+sherri.sera@enron.com,False,,,7,0.01916,12
+lexi.elliott@enron.com,False,,,7,0.01869,3
+bob.shults@enron.com,False,,,135,0.01849,2
+lavorato@enron.com,False,,,7,0.01726,8
+travis.mccullough@enron.com,False,,,135,0.01508,9
+stephanie.panus@enron.com,False,,,135,0.01461,3
+twanda.sweet@enron.com,False,,,7,0.01416,7
+justin.rostant@enron.com,False,,,135,0.01063,2
+leslie.hansen@enron.com,False,,,135,0.01056,3
+alan.aronowitz@enron.com,False,,,135,0.0103,7
+david.forster@enron.com,False,,,135,0.00971,2
+greg.piper@enron.com,False,,,7,0.00937,9
+liz.taylor@enron.com,False,,,7,0.00936,9
+holly.keiser@enron.com,False,,,135,0.00894,2
+mary.solmonson@enron.com,False,,,7,0.0089,2
+tracy.ngo@enron.com,False,,,135,0.00879,3
+patti.thompson@enron.com,False,,,7,0.00864,3
+paul.simons@enron.com,False,,,135,0.0082,4
+molly.harris@enron.com,False,,,135,0.00817,2
+raislerk@sullcrom.com,False,,,135,0.00809,3
+kay.chapman@enron.com,False,,,7,0.0071,5
+joannie.williamson@enron.com,False,,,7,0.00654,10
+cindy.olson@enron.com,False,,,7,0.00612,5
+brent.hendry@enron.com,False,,,135,0.00597,2
+mike.jordan@enron.com,False,,,7,0.0057,3
+hector.mcloughlin@enron.com,False,,,7,0.00553,2
+ted.murphy@enron.com,False,,,7,0.00536,9
+jaime.williams@enron.com,False,,,7,0.00533,2
+peter.keohane@enron.com,False,,,135,0.00502,6
+taffy.milligan@enron.com,False,,,135,0.00498,4
+janette.elbertson@enron.com,False,,,135,0.00491,11
+justin.boyd@enron.com,False,,,135,0.00481,6
+s..bradford@enron.com,False,,,135,0.00477,9
+chip.schneider@enron.com,False,,,7,0.00474,10
+cheryl.nelson@enron.com,False,,,135,0.00465,2
+eugenio.perez@enron.com,False,,,7,0.0046,3
+kate.cole@enron.com,False,,,7,0.00456,5
+paula.rieker@enron.com,False,,,7,0.00448,12
+david.minns@enron.com,False,,,135,0.00445,2
+adam.johnson@enron.com,False,,,135,0.00442,2
+christian.yoder@enron.com,False,,,135,0.00434,2
+sami.arap@enron.com,False,,,135,0.00432,2
+alice.wright@enron.com,False,,,135,0.00427,5
+jim.fallon@enron.com,False,,,7,0.00427,10
+sharron.westbrook@enron.com,False,,,7,0.00426,7
+gina.corteselli@enron.com,False,,,7,0.00416,6
+keegan.farrell@enron.com,False,,,135,0.0041,2
+t..hodge@enron.com,False,,,135,0.00406,8
+harlan.murphy@enron.com,False,,,135,0.00395,3
+kevin.presto@enron.com,False,,,7,0.00387,3
+clara.carrington@enron.com,False,,,7,0.00386,2
+susan.musch@enron.com,False,,,135,0.00381,2
+john.viverito@enron.com,False,,,135,0.0037,2
+nancy.muchmore@enron.com,False,,,135,0.00368,2
+john.gillespie@enron.com,False,,,7,0.00352,3
+tammie.schoppe@enron.com,False,,,7,0.00351,2
+angela.davis@enron.com,False,,,135,0.00346,6
+jonathan.whitehead@enron.com,False,,,135,0.00331,2
+brant.reves@enron.com,False,,,135,0.00316,4
+sue.ford@enron.com,False,,,7,0.00304,4
+shari.stack@enron.com,False,,,135,0.00291,6
+andria.stevens@enron.com,False,,,7,0.0029,2
+rastin@velaw.com,False,,,7,0.0029,2
+susan.bailey@enron.com,False,,,135,0.00285,2
+carol.moffett@enron.com,False,,,7,0.00278,4
+hardie.davis@enron.com,False,,,7,0.00278,4
+sandy.haldeman@enron.com,False,,,135,0.00278,3
+jarek.astramowicz@enron.com,False,,,7,0.00269,2
+petej@andrews-kurth.com,False,,,135,0.00265,2
+bob.bowen@enron.com,False,,,135,0.00264,2
+samantha.boyd@enron.com,False,,,135,0.00255,2
+fernley.dyson@enron.com,False,,,7,0.00251,5
+greg.johnston@enron.com,False,,,135,0.00251,2
+bryan.seyfried@enron.com,False,,,135,0.00244,8
+melissa.becker@enron.com,False,,,7,0.00242,4
+frank.hayden@enron.com,False,,,7,0.00239,4
+l..wells@enron.com,False,,,7,0.00239,5
+wendy.conwell@enron.com,False,,,135,0.00229,3
+marcus.nettelton@enron.com,False,,,135,0.00224,6
+e..haedicke@enron.com,False,,,135,0.0022,15
+michael.garberding@enron.com,False,,,135,0.00204,3
+sherri.reinartz@enron.com,False,,,7,0.00191,2
+richard.sage@enron.com,False,,,135,0.00188,4
+jeffrey.hodge@enron.com,False,,,135,0.00181,4
+susan.flynn@enron.com,False,,,135,0.00178,2
+darin.schmidt@enron.com,False,,,7,0.00165,2
+jenny.helton@enron.com,False,,,135,0.00165,2
+sem@coral.ocn.ne.jp,False,,,7,0.00165,2
+soma.ghosh@enron.com,False,,,135,0.00165,2
+tina.spiller@enron.com,False,,,7,0.00165,2
+raymond.bowen@enron.com,False,,,7,0.00161,9
+janet.dietrich@enron.com,False,,,7,0.00158,7
+carol.st.@enron.com,False,,,135,0.00155,4
+daniel.diamond@enron.com,False,,,135,0.00155,3
+beth.apollo@enron.com,False,,,7,0.00152,4
+jeffrey.sherrick@enron.com,False,,,7,0.00152,5
+kaye.ellis@enron.com,False,,,135,0.00152,8
+pam.metoyer@enron.com,False,,,7,0.00152,3
+john.sherriff@enron.com,False,,,135,0.0014,10
+clement.abrams@enron.com,False,,,135,0.00139,2
+darren.delage@enron.com,False,,,135,0.00139,2
+gary.stadler@enron.com,False,,,7,0.00139,4
+kathryn.schultea@enron.com,False,,,7,0.00139,2
+limor.nissan@enron.com,False,,,135,0.00139,2
+s..theriot@enron.com,False,,,135,0.00139,2
+steve.van@enron.com,False,,,135,0.00139,2
+cassandra.schultz@enron.com,False,,,7,0.00138,7
+loretta.brelsford@enron.com,False,,,7,0.0013,2
+betty.tauzier@enron.com,False,,,7,0.00126,2
+derek.davies@enron.com,False,,,135,0.00126,3
+janine.juggins@enron.com,False,,,135,0.00126,3
+lucy.marshall@enron.com,False,,,7,0.00126,5
+marie.hejka@enron.com,False,,,7,0.00126,2
+matthew.scrimshaw@enron.com,False,,,7,0.00126,2
+melissa.murphy@enron.com,False,,,135,0.00126,2
+sharon.morgan@enron.com,False,,,7,0.00126,3
+rob.walls@enron.com,False,,,7,0.00119,9
+becky.spencer@enron.com,False,,,135,0.00118,2
+david.nutt@enron.com,False,,,7,0.00113,4
+diana.higgins@enron.com,False,,,135,0.00113,2
+h..douglas@enron.com,False,,,7,0.00113,4
+lisa.fair@enron.com,False,,,7,0.00113,2
+morris.clark@enron.com,False,,,135,0.00113,2
+robert.george@enron.com,False,,,135,0.00113,2
+sem@eaccess.net,False,,,7,0.00113,2
+sharon.crawford@enron.com,False,,,135,0.00113,4
+debbie.brackett@enron.com,False,,,135,0.0011,4
+stephanie.harris@enron.com,False,,,7,0.00109,4
+fletcher.sturm@enron.com,False,,,7,0.00104,2
+jdilg@velaw.com,False,,,7,0.00104,3
+kevin.garland@enron.com,False,,,7,0.00104,9
+lydia.cannon@enron.com,False,,,135,0.00104,2
+robert.bruce@enron.com,False,,,135,0.00104,2
+edmund.cooper@enron.com,False,,,135,0.00103,4
+kimberly.hillis@enron.com,False,,,7,0.00103,3
+richardson@copn.com,False,,,7,0.00103,3
+laurel.adams@enron.com,False,,,135,0.00101,2
+tom.moran@enron.com,False,,,135,0.00097,3
+david.portz@enron.com,False,,,135,0.00094,3
+sara.davidson@enron.com,False,,,7,0.00091,6
+andrea.yowman@enron.com,False,,,7,0.0009,4
+dorothy.dalton@enron.com,False,,,7,0.0009,5
+brent.price@enron.com,False,,,7,0.00087,4
+clint.freeland@enron.com,False,,,135,0.00081,4
+george.wasaff@enron.com,False,,,7,0.00079,3
+c..koehler@enron.com,False,,,135,0.00078,4
+katherine.brown@enron.com,False,,,7,0.00078,2
+mark.frevert@enron.com,False,,,7,0.00076,6
+ted.bland@enron.com,False,,,7,0.00071,2
+allan.sommer@enron.com,False,,,7,0.00065,2
+bridget.maronge@enron.com,False,,,7,0.00065,15
+jan.johnson@enron.com,False,,,7,0.00065,3
+jklauber@llgm.com,False,,,135,0.00065,2
+joel.ephross@enron.com,False,,,135,0.00065,9
+john.suttle@enron.com,False,,,135,0.00065,3
+rbaird@velaw.com,False,,,135,0.00065,3
+rick.antonoff@cwt.com,False,,,135,0.00065,2
+robert.eickenroht@enron.com,False,,,135,0.00065,10
+rosie.castillo@enron.com,False,,,7,0.00065,2
+sean.zurbrick@enron.com,False,,,7,0.00065,2
+slava.brin@chase.com,False,,,7,0.00065,2
+joyce.dorsey@enron.com,False,,,135,0.00063,8
+gary.hickerson@enron.com,False,,,135,0.00061,7
+nancy.hernandez@enron.com,False,,,7,0.00059,2
+anne.koehler@enron.com,False,,,135,0.00052,3
+e.sullo@enron.com,False,,,7,0.00052,3
+frank.sayre@enron.com,False,,,135,0.00052,3
+herbert_molina@juno.com,False,,,7,0.00052,2
+ipayit@enron.com,False,,,7,0.00052,4
+joanne.rozycki@enron.com,False,,,135,0.00052,2
+michael.guerriero@enron.com,False,,,7,0.00052,2
+n..gray@enron.com,False,,,135,0.00052,3
+steve.young@enron.com,False,,,7,0.00052,3
+donna.lowry@enron.com,False,,,135,0.00051,3
+margaret.daffin@enron.com,False,,,7,0.00042,2
+laura.valencia@enron.com,False,,,7,0.00041,8
+michael.kass@enron.com,False,,,7,0.0004,2
+ankush.sen@enron.com,False,,,7,0.00039,3
+beverly.stephens@enron.com,False,,,7,0.00039,2
+brenda.whitehead@enron.com,False,,,135,0.00039,3
+c..bland@enron.com,False,,,7,0.00039,4
+faith.killen@enron.com,False,,,7,0.00039,2
+jane.mcbride@enron.com,False,,,135,0.00039,2
+jeff.nogid@enron.com,False,,,135,0.00039,2
+john.peyton@enron.com,False,,,135,0.00039,2
+karen.burke@enron.com,False,,,7,0.00039,3
+kay.young@enron.com,False,,,135,0.00039,4
+misha.siegel@enron.com,False,,,7,0.00039,3
+msheehan@adventis.com,False,,,7,0.00039,2
+nony.flores@enron.com,False,,,135,0.00039,3
+paul.radous@enron.com,False,,,135,0.00039,2
+rex.shelby@enron.com,False,,,135,0.00039,3
+richard.lydecker@enron.com,False,,,7,0.00039,5
+services.enron@enron.com,False,,,7,0.00039,2
+tanya.rohauer@enron.com,False,,,135,0.00039,5
+erica.braden@enron.com,False,,,135,0.00038,4
+maribel.monterrey@enron.com,False,,,135,0.00032,2
+stephen.stock@enron.com,False,,,7,0.00029,2
+beth.perlman@enron.com,False,,,7,0.00028,2
+asnyirenda@zesco.co.zm,False,,,7,0.00026,2
+dan.boyle@enron.com,False,,,135,0.00026,3
+daniel.rogers@enron.com,False,,,135,0.00026,2
+deb.korkmas@enron.com,False,,,135,0.00026,2
+denis.o'connell@enron.com,False,,,135,0.00026,2
+edward.sacks@enron.com,False,,,135,0.00026,4
+elena.kapralova@enron.com,False,,,135,0.00026,2
+franklevy@fairair.com,False,,,7,0.00026,2
+genia.fitzgerald@enron.com,False,,,135,0.00026,2
+georgeanne.hodges@enron.com,False,,,7,0.00026,2
+h..boots@enron.com,False,,,135,0.00026,7
+jason.peters@enron.com,False,,,135,0.00026,2
+jeff.donahue@enron.com,False,,,7,0.00026,12
+jim.armogida@enron.com,False,,,135,0.00026,4
+john.allison@enron.com,False,,,7,0.00026,3
+karen.heathman@enron.com,False,,,7,0.00026,5
+ken.rice@enron.com,False,,,7,0.00026,4
+l..carson@enron.com,False,,,7,0.00026,5
+lafuze@enron.com,False,,,7,0.00026,2
+lynn.pikofsky@enron.com,False,,,7,0.00026,2
+mary.joyce@enron.com,False,,,7,0.00026,6
+paul.quilkey@enron.com,False,,,135,0.00026,3
+peter.berzins@enron.com,False,,,135,0.00026,2
+rudi.zipter@enron.com,False,,,135,0.00026,4
+villcats@aol.com,False,,,7,0.00026,2
+yolanda.ford@enron.com,False,,,135,0.00026,2
+mark.pickering@enron.com,False,,,7,0.00025,3
+susan.skarness@enron.com,False,,,7,0.00021,3
+philippe.bibi@enron.com,False,,,7,0.00018,7
+larry.hunter@enron.com,False,,,135,0.00017,2
+james.new@enron.com,False,,,7,0.00016,3
+andrew.cornfield@enron.com,False,,,7,0.00013,2
+araceli.romero@enron.com,False,,,7,0.00013,3
+bruce.lundstrom@enron.com,False,,,7,0.00013,5
+carolyn.george@enron.com,False,,,135,0.00013,4
+chaundra.woods@enron.com,False,,,135,0.00013,4
+darlene.forsyth@enron.com,False,,,7,0.00013,10
+debra.hicks@enron.com,False,,,7,0.00013,2
+dorothy.youngblood@enron.com,False,,,7,0.00013,4
+dortha.gray@enron.com,False,,,7,0.00013,7
+drew.ries@enron.com,False,,,7,0.00013,3
+elaine.schield@enron.com,False,,,7,0.00013,2
+emy.geraldo@enron.com,False,,,7,0.00013,2
+federico.cerisoli@enron.com,False,,,7,0.00013,2
+george.mckean@enron.com,False,,,135,0.00013,6
+georgene.moore@enron.com,False,,,7,0.00013,6
+j..detmering@enron.com,False,,,7,0.00013,4
+jay.fitzgerald@enron.com,False,,,7,0.00013,2
+jay.webb@enron.com,False,,,135,0.00013,2
+joseph.deffner@enron.com,False,,,7,0.00013,6
+joseph.henry@enron.com,False,,,135,0.00013,3
+k..heathman@enron.com,False,,,7,0.00013,2
+lauren.hagerty@enron.com,False,,,135,0.00013,3
+lauren.urquhart@enron.com,False,,,7,0.00013,2
+lillian.bailey@enron.com,False,,,7,0.00013,3
+m..taylor@enron.com,False,,,7,0.00013,2
+marion.sczykutowicz@enron.com,False,,,7,0.00013,5
+mark.mixon@enron.com,False,,,7,0.00013,2
+martin.rosell@enron.com,False,,,135,0.00013,2
+michael.brown@enron.com,False,,,135,0.00013,8
+mike.fowler@enron.com,False,,,135,0.00013,2
+randy.young@enron.com,False,,,135,0.00013,5
+rebecca.mcdonald@enron.com,False,,,7,0.00013,2
+rebekah.rushing@enron.com,False,,,7,0.00013,4
+rodney.malcolm@enron.com,False,,,7,0.00013,2
+ryan.seleznov@enron.com,False,,,7,0.00013,3
+s..muller@enron.com,False,,,7,0.00013,4
+shelly.jones@enron.com,False,,,7,0.00013,3
+ssusman@susmangodfrey.com,False,,,7,0.00013,2
+stephanie.mcginnis@enron.com,False,,,7,0.00013,2
+terrie.james@enron.com,False,,,7,0.00013,5
+thomas.gros@enron.com,False,,,7,0.00013,3
+tracy.foy@enron.com,False,,,135,0.00013,2
+travis.winfrey@enron.com,False,,,135,0.00013,2
+trena.mcfarland@enron.com,False,,,135,0.00013,2
+veronica.valdez@enron.com,False,,,7,0.00013,5
+vladimir.gorny@enron.com,False,,,7,0.00013,3
+w..brown@enron.com,False,,,135,0.00013,3
+william.bradford@enron.com,False,,,135,0.00013,10
+aparna.rajaram@enron.com,False,,,135,0.00012,3
+kelly.johnson@enron.com,False,,,7,0.00012,7
+sharon.butcher@enron.com,False,,,7,0.00012,6
+bradford.larson@enron.com,False,,,7,0.00011,3
+barry.pearce@enron.com,False,,,7,8e-05,9
+david.gorte@enron.com,False,,,7,6e-05,11
+joe.kishkill@enron.com,False,,,7,1e-05,3
+a..hudler@enron.com,False,,,135,0.0,14
+bjorn.hagelmann@enron.com,False,,,7,0.0,5
+bruce.garner@enron.com,False,,,135,0.0,2
+carol.north@enron.com,False,,,135,0.0,2
+cynthia.barrow@enron.com,False,,,7,0.0,3
+daniel.castagnola@enron.com,False,,,7,0.0,2
+jaime.alatorre@enron.com,False,,,7,0.0,2
+jeff.blumenthal@enron.com,False,,,135,0.0,2
+jennifer.velasco@enron.com,False,,,7,0.0,2
+joe.gold@enron.com,False,,,135,0.0,4
+kathy.kokas@enron.com,False,,,7,0.0,2
+kelly.templeton@enron.com,False,,,135,0.0,3
+kevin.hannon@enron.com,False,,,7,0.0,7
+london.brown@enron.com,False,,,7,0.0,8
+lori.pinder@enron.com,False,,,7,0.0,6
+mark.holsworth@enron.com,False,,,135,0.0,2
+r..brackett@enron.com,False,,,135,0.0,4
+regina.karsolich@enron.com,False,,,7,0.0,3
+sheila.walton@enron.com,False,,,7,0.0,6
+stephen.douglas@enron.com,False,,,135,0.0,6
+treasa.kirby@enron.com,False,,,135,0.0,3
+waltm@wheatstoneinvestments.com,False,,,7,0.0,2

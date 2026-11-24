@@ -112,13 +112,14 @@ moving real economic risk to an outside party. Insider on both sides = strong si
 
 ## Material for "Was the set good? What would we fix? What can't be fixed?"
 
-- **Validation (step 7):** all 5 Powers Report events caught; median known-suspicious email ranked 217th of 448 vs
-  376th for routine emails; 2 routine emails passed (both confirmed by reading); 0 false deal-name matches passed.
+- **Validation (step 7):** all 5 Powers Report events caught; median known-suspicious email ranked 158th of 448 vs
+  383rd for routine emails (217th vs 376th before the step 4 network bonus); 2 routine emails passed (both confirmed by reading); 0 false deal-name matches passed.
 - **Label check:** 2 emails labeled routine from their subjects ("meeting") turned out to be substantive, and both
   became final emails (#4, #5). The model found what subject-only labels missed.
 - **Known gap:** the Raptor position reports, the clearest record that Enron knew about the capacity shortfall, score
   low because they state the problem without describing a fix. They are context, not the act.
-- **Fix next time:** score attachments; add the network bonus (step 4); rewrite sign S7 to cover "reporting a shortfall"
+- **Network (step 4):** all five final emails involve the cohort; #4 is also in a "both sides" thread.
+- **Fix next time:** score attachments; tighten the "both sides" list (Mordaunt over-flags); rewrite sign S7 to cover "reporting a shortfall"
   using only Powers language (not validation emails); validate on events held out from tuning.
 - **Can't fix:** Fastow, Glisan, Kopper, Causey and McMahon have no mailboxes, so their side survives only in others'
   inboxes; decisions made by phone or in meetings; attachments (the actual reports) are not in the corpus; every final

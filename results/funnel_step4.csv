@@ -1,0 +1,6 @@
+step,what,emails_in,emails_out
+4a,People in the email graph (merged addresses),206607,40412
+4b,Region: Louvain communities holding 25%+ of seeds (people),40412,7722
+4c,Cohort: seeds + top 15% betweenness with 2+ seed contacts (people),7722,362
+4d,"Clean emails sent to or from the cohort (ranking bonus, nothing removed)",206607,66334
+4e,"Emails in 'both sides' threads (ranking bonus, nothing removed)",206607,355

@@ -2,7 +2,7 @@
 
 **Due: Monday, Dec 7, 2026, 8:59 pm PST.** Target submit: Dec 7 by noon (buffer).
 
-Last updated: Tue Nov 24 (steps 7-8 done; step 8 needs reviewer 2; step 4 still open).
+Last updated: Tue Nov 24 (steps 0-8 done; step 8 needs reviewer 2).
 
 This file is the source of truth. If it disagrees with the PDF plan (for example, step 2 moved from Nathan to Duc Huy), follow this file.
 Step numbers here (0-10) are the group's steps. The numbered lists on each person's page of the PDF plan are separate.
@@ -16,9 +16,9 @@ Status: ⬜ not started · 🟨 in progress · ✅ done
 | 1 | Shared setup (repo, Teams, funnel log) | Duc Huy | 0 | Wed Nov 18 | ✅ |
 | 2 | Export and clean the emails | Duc Huy | 1 | Fri Nov 20 | ✅ |
 | 3 | Deal, people and term lists | Nathan | 1 | Fri Nov 20 | ✅ |
-| 4 | Network: find the SPE cohort | Sajeera | 2, 3 | Tue Nov 24 | ⬜ |
+| 4 | Network: find the SPE cohort | Duc Huy | 2, 3 | Tue Nov 24 | ✅ |
 | 5 | Keyword ranking | Andrew | 2, 3 | Tue Nov 24 | ✅ |
-| 6 | Sign scoring and combining | Andrew | 4, 5 | Mon Nov 30 | ✅ (rerun when step 4 lands) |
+| 6 | Sign scoring and combining | Andrew | 4, 5 | Mon Nov 30 | ✅ |
 | 7 | Validation and threshold tuning | Duc Huy, Andrew | 6 | Wed Dec 2 | ✅ |
 | 8 | Pick the final 5-8 emails | Duc Huy, second reviewer (Nathan?) | 7 | Thu Dec 3 | 🟨 (reviewer 2 to confirm) |
 | 9 | Email analysis and paper sections | All | 8 | Sat Dec 5 | 🟨 |
@@ -75,16 +75,16 @@ Save these exact file names, since the scripts read them:
 - [x] **Checked against the Powers Report (Nov 21):** all active deal names appear in it except Grizzly I and Roadrunner I (from the emails). Roles confirmed (Southampton Place partners: Glisan, Mordaunt, Lynn, Yaeger Patel, Hinds; Trushar Patel worked on the later Raptors); only Chris Loehr's title is unconfirmed. Added William Dodson (Kopper's partner, Chewco; no address in the corpus). Correction: Powers ch. VI lists Cuiaba, ENA CLO, Nowa Sarzyna, MEGS, Yosemite and Backbone as LJM deals; they went into `terms.txt` (noisy as deal names), with Big River Funding, Little River Funding and Big Doe (0 real hits).
 - **Done when:** lists are committed to the repo and posted in Teams
 
-## Step 4: Network: find the SPE cohort (Sajeera)
-Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo; columns listed in README). Use `sender_person` and `recipient_persons`.
-- [ ] Build the sender-to-recipient graph
-- [ ] Mark seed people from Nathan's list
-- [ ] Louvain community detection; pick the community with the most seeds
-- [ ] Betweenness centrality; seeds plus the top 15% form the cohort
-- [ ] Flag "both sides" threads (an Enron approver plus an LJM-linked person)
-- [ ] Make one network chart for the paper
-- **Done when:** cohort list and flags are handed to Andrew, count logged
-
+## Step 4: Network: find the SPE cohort (Duc Huy)
+Script: `scripts/04_network_cohort.py` (about 1 minute). Notes for the paper: `docs/paper/network_notes.md`.
+- [x] Graph of 40,412 people and 135,913 email pairs from the clean data
+- [x] 35 seeds from `lists/people.csv`
+- [x] Louvain: the seeds split across two large communities (approvers / Raptor working group), so both are used
+- [x] Betweenness inside them; cohort = seeds + top 15% by rank who emailed 2+ seeds = **362 people** (`results/step4_cohort.csv`)
+- [x] System addresses removed and listed (`results/step4_cohort_removed.csv`)
+- [x] "Both sides" flag: 194 threads, 355 emails (`results/step4_both_sides.csv`)
+- [x] Network chart for the paper: `results/step4_network.png`
+- [x] Bonuses applied in step 7 (no model rerun needed): median known-suspicious rank 217 -> 158; same 34 review threads
 ## Step 5: Keyword ranking (Andrew)
 Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo). Search `subject` + `body`.
 - [x] Rank emails by the term lists with BM25 on the clean file. `scripts/05_keyword_ranking.py` computes BM25 itself (same formula and settings as Elasticsearch: k1 1.2, b 0.75; idf from all 206,607 clean emails) so multi-word terms count as phrases; no new package needed. About 1-2 min.
@@ -110,7 +110,7 @@ Script: `scripts/07_validation.py` (pandas only; reuses step 6's saved similarit
 - [x] Chosen by the pre-set rule (most events, then fewest routine emails, then closest to 50 threads): **TOP_PCT = 5, MIN_SIGNS = 1.5** -> 51 emails in 34 threads; all 5 events covered (step 6's setting covered 4); 2 routine emails pass; 0 false matches pass; median rank 217 (suspicious) vs 376 (routine)
 - [x] Label check: the 4 "routine" emails that passed were read; 2 were mislabeled by subject and are substantive (they became final emails #4 and #5)
 - [x] Finding: the Raptor position reports score low; they state the shortfall but describe no fix (context, not the act). Not fixed by rewording signs, to keep validation honest
-- [x] `scripts/06_sign_scoring.py` now uses MIN_SIGNS = 1.5. **Andrew:** when step 4 lands, rerun step 6 for the cohort bonus, then rerun `scripts/07_validation.py`
+- [x] `scripts/06_sign_scoring.py` now uses MIN_SIGNS = 1.5. Step 4 bonuses are applied in `scripts/07_validation.py`, so step 6 does not need to rerun
 - **Done when:** suspicious threads rank high, routine ones rank low, review list delivered (`results/step7_top_threads.csv`)
 
 ## Step 8: Pick the final 5-8 emails (Duc Huy, second reviewer)
@@ -134,7 +134,7 @@ Paper outline with owners and the full funnel table: `docs/paper/OUTLINE.md`.
 - [ ] Duc Huy: write the email analysis section from the evidence notes
 - [ ] Duc Huy: definition; data and cleaning (moved from Nathan, since Duc Huy did step 2); validation and selection (steps 7-8)
 - [ ] Nathan: external sources section (and reviewer 2 for step 8)
-- [ ] Sajeera: strategy overview, network method and chart
+- [ ] Duc Huy: strategy overview and network method with the chart (notes in `docs/paper/network_notes.md`)
 - [x] Andrew: text search and scoring method (`docs/paper/text_search_and_scoring.md`)
 - [ ] Everyone: one paragraph on what to fix next time and what can't be fixed
 
@@ -157,7 +157,7 @@ Paper outline with owners and the full funnel table: `docs/paper/OUTLINE.md`.
 | 2e | Drop mass emails, lists, newsletters (SPE deal emails kept) | 246,050 | 233,331 | Duc Huy |
 | 2f | Keep June 1999 - Dec 2001 | 233,331 | 206,607 | Duc Huy |
 | 3 | Rerun with step 3 aliases and deal list (Nov 21): funnel unchanged; 203 address variants merged (was 182) | 517,401 | 206,607 | Nathan |
-| 4 | Cohort emails | | | Sajeera |
+| 4 | Cohort of 362 people; emails involving them (ranking bonus, nothing removed) | 206,607 | 66,334 | Duc Huy |
 | 5a | Name an SPE vehicle or deal | 206,607 | 737 | Andrew |
 | 5b | Drop false matches (bare "Rhythms", "Raptor Center", "Pronghorn I/C") | 737 | 694 | Andrew |
 | 5c | Drop news, forwarded articles, document-preservation notices | 694 | 548 | Andrew |
