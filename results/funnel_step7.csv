@@ -1,0 +1,4 @@
+step,what,emails_in,emails_out
+7a,In-scope candidates from step 6,548,448
+7b,"Tuned rule: sign = top 5.0%, pass at 1.5+ signs",448,51
+7c,Grouped into threads (review list for step 8),51,34

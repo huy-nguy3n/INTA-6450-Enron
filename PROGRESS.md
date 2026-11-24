@@ -2,7 +2,7 @@
 
 **Due: Monday, Dec 7, 2026, 8:59 pm PST.** Target submit: Dec 7 by noon (buffer).
 
-Last updated: Sat Nov 21 (steps 0-2 done; step 3 lists drafted and aliases rerun; in review on branch nathan/step3-lists).
+Last updated: Tue Nov 24 (steps 7-8 done; step 8 needs reviewer 2; step 4 still open).
 
 This file is the source of truth. If it disagrees with the PDF plan (for example, step 2 moved from Nathan to Duc Huy), follow this file.
 Step numbers here (0-10) are the group's steps. The numbered lists on each person's page of the PDF plan are separate.
@@ -19,9 +19,9 @@ Status: ⬜ not started · 🟨 in progress · ✅ done
 | 4 | Network: find the SPE cohort | Sajeera | 2, 3 | Tue Nov 24 | ⬜ |
 | 5 | Keyword ranking | Andrew | 2, 3 | Tue Nov 24 | ✅ |
 | 6 | Sign scoring and combining | Andrew | 4, 5 | Mon Nov 30 | ✅ (rerun when step 4 lands) |
-| 7 | Validation and threshold tuning | Duc Huy, Andrew | 6 | Wed Dec 2 | ⬜ |
-| 8 | Pick the final 5-8 emails | Duc Huy, second reviewer | 7 | Thu Dec 3 | ⬜ |
-| 9 | Email analysis and paper sections | All | 8 | Sat Dec 5 | ⬜ |
+| 7 | Validation and threshold tuning | Duc Huy, Andrew | 6 | Wed Dec 2 | ✅ |
+| 8 | Pick the final 5-8 emails | Duc Huy, second reviewer (Nathan?) | 7 | Thu Dec 3 | 🟨 (reviewer 2 to confirm) |
+| 9 | Email analysis and paper sections | All | 8 | Sat Dec 5 | 🟨 |
 | 10 | Merge, proofread, submit | Duc Huy | 9 | Mon Dec 7, noon | ⬜ |
 
 Thanksgiving is Thu Nov 26, so steps 4-5 are due before it.
@@ -104,22 +104,38 @@ Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo). Search `subje
 - **Done when:** ranked list of threads saved, count logged. Saved: `results/step6_passing_emails.csv` (45 emails, with the matching passage for each sign) and `results/step6_top_threads.csv` (32 threads)
 
 ## Step 7: Validation and threshold tuning (Duc Huy, Andrew)
-- [ ] Duc Huy: build known-suspicious threads (Powers Report dates; leads already found: Dec 2000 Raptor credit-capacity reports, Feb 2001 Raptor 2 to Raptor 4 swap transfer) and known-routine ones
-- [ ] Check where they rank; send results to Andrew
-- [ ] Andrew: tune thresholds and hand over the top 50 threads
-- **Done when:** suspicious threads rank high, routine ones rank low, top 50 delivered
+Script: `scripts/07_validation.py` (pandas only; reuses step 6's saved similarities, runs in seconds).
+- [x] Known-suspicious set by fixed rule, written before looking at scores: candidates in 5 Powers Report event windows whose subject names the event (63 emails: Rhythms unwind p. 89, Talon/LJM2 $41M pp. 102-107, Avici back-dating p. 108, credit-capacity shortfall and cross-guarantee pp. 110-121, Q1 2001 restructuring pp. 121-125). Known-routine set: 59 logistics emails and false deal matches. All in `lists/validation_set.csv`
+- [x] Reproduced step 6 exactly (45 emails, 32 threads), then swept TOP_PCT 5-10 and MIN_SIGNS 1.5-2.5 (`results/step7_sweep.csv`)
+- [x] Chosen by the pre-set rule (most events, then fewest routine emails, then closest to 50 threads): **TOP_PCT = 5, MIN_SIGNS = 1.5** -> 51 emails in 34 threads; all 5 events covered (step 6's setting covered 4); 2 routine emails pass; 0 false matches pass; median rank 217 (suspicious) vs 376 (routine)
+- [x] Label check: the 4 "routine" emails that passed were read; 2 were mislabeled by subject and are substantive (they became final emails #4 and #5)
+- [x] Finding: the Raptor position reports score low; they state the shortfall but describe no fix (context, not the act). Not fixed by rewording signs, to keep validation honest
+- [x] `scripts/06_sign_scoring.py` now uses MIN_SIGNS = 1.5. **Andrew:** when step 4 lands, rerun step 6 for the cohort bonus, then rerun `scripts/07_validation.py`
+- **Done when:** suspicious threads rank high, routine ones rank low, review list delivered (`results/step7_top_threads.csv`)
 
 ## Step 8: Pick the final 5-8 emails (Duc Huy, second reviewer)
-- [ ] Write the selection criteria before reading
-- [ ] Two people read the top threads and agree on 5-8 emails
-- [ ] Save each email's full text, sender, recipients, date
+- [x] Selection criteria written before reading: `docs/SELECTION_CRITERIA.md`
+- [x] Reviewer 1 (Duc Huy) read all 34 threads: 5 selected, 9 considered but not selected, 20 rejected, each with the failed criterion and reason (`results/step8_selection.csv`)
+- [ ] **Reviewer 2 (suggest Nathan): read the 5 picks and the 9 "considered" threads; fill in `reviewer_2_agrees`**
+- [x] Full text of each final email saved in `results/final_emails/`
+
+| # | Date | Email | Main signs | Powers |
+|---|---|---|---|---|
+| 1 | Apr 12, 2000 | Talon: PwC analysis sets LJM2's return ($30m / 25-30% IRR) before any hedging | Windfall, own stock | pp. 102-107 |
+| 2 | Oct 26, 2000 | Raptor I: lock in Enron's stock value in Talon "by the end of business today" | Own stock, capacity patch, insider | pp. 110-111 |
+| 3 | Mar 9-12, 2001 | Raptor restructuring plan: 12M Enron shares to add $294-378M of credit capacity | Capacity patch, own stock, concerns | pp. 121-125 |
+| 4 | Apr 16, 2001 | Fastow to Skilling: LJM "put at a disadvantage" as bidder for an Enron business | Insider on both sides, overridden control | (not in Powers) |
+| 5 | Aug 23-27, 2001 | After the March "fix-up": "share dilution but no impact on Enron income" | Own stock, capacity patch | pp. 121-128 |
 - **Done when:** final emails saved in `results/final_emails/`
 
 ## Step 9: Email analysis and paper sections (All)
-- [ ] Duc Huy: for each email, an accurate summary, signs present, evidence for and against, tie to the definition
-- [ ] Nathan: data and cleaning section, external sources
+Paper outline with owners and the full funnel table: `docs/paper/OUTLINE.md`.
+- [x] Evidence notes for each final email (exact quotes, signs, for/against, Powers pages): `docs/paper/final_emails_evidence.md`
+- [ ] Duc Huy: write the email analysis section from the evidence notes
+- [ ] Duc Huy: definition; data and cleaning (moved from Nathan, since Duc Huy did step 2); validation and selection (steps 7-8)
+- [ ] Nathan: external sources section (and reviewer 2 for step 8)
 - [ ] Sajeera: strategy overview, network method and chart
-- [ ] Andrew: text search and scoring method
+- [x] Andrew: text search and scoring method (`docs/paper/text_search_and_scoring.md`)
 - [ ] Everyone: one paragraph on what to fix next time and what can't be fixed
 
 ## Step 10: Merge, proofread, submit (Duc Huy)
@@ -148,5 +164,6 @@ Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo). Search `subje
 | 6b | Set aside emails sent on or after Oct 16, 2001 (after-the-fact) | 548 | 448 | Andrew |
 | 6c | SPE mention plus 2+ signs (sign = top 5%; avoidance = half) | 448 | 45 | Andrew |
 | 6d | Grouped into threads | 45 | 32 | Andrew |
-| 7 | Top threads after tuning | | 50 | Andrew |
-| 8 | Final emails | | 5-8 | Duc Huy |
+| 7b | Tuned rule: sign = top 5%, pass at 1.5+ signs (validated on 5 Powers events) | 448 | 51 | Duc Huy |
+| 7c | Grouped into threads (review list) | 51 | 34 | Duc Huy |
+| 8 | Read all 34 threads against written criteria; final emails | 51 | 5 | Duc Huy (+ reviewer 2) |

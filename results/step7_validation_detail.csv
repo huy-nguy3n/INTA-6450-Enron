@@ -1,0 +1,125 @@
+label,event,event_name,powers_pages,date,subject,id,rank_step6,passes_step6,rank_tuned,passes_tuned,weighted_signs,signs_present
+routine (false deal match),,,,2000-02-08 06:11:00+00:00,ENA-Tax Department Promotions/Organization Chart,beck-s/all_documents/2628.,209.0,False,209.0,False,0.0,
+routine (false deal match),,,,2000-02-23 01:10:00+00:00,Fwd: One Liners,rogers-b/all_documents/1838.,214.0,False,214.0,False,0.0,
+routine (false deal match),,,,2000-06-15 14:20:00+00:00,FW: Funnies,davis-d/all_documents/343.,232.0,False,232.0,False,0.0,
+routine (false deal match),,,,2000-06-21 17:30:00+00:00,Farewell Happy Hour for Jamie Ginsberg,nemec-g/all_documents/826.,234.0,False,234.0,False,0.0,
+routine (false deal match),,,,2000-07-06 12:09:00+00:00,Farewell Happy Hour for Jamie Ginsberg,nemec-g/all_documents/894.,236.0,False,236.0,False,0.0,
+routine (false deal match),,,,2001-01-30 14:22:00+00:00,Some Ting Wong,wolfe-j/all_documents/42.,347.0,False,347.0,False,0.0,
+routine (false deal match),,,,2001-02-12 12:31:00+00:00,Bio of Drue Pearce 22nd AK State Legislature,shapiro-r/all_documents/163.,354.0,False,354.0,False,0.0,
+routine (false deal match),,,,2001-04-20 23:40:14+00:00,RedRockExpansionBids.xls,lokay-m/tw_commercial_group/1135.,379.0,False,379.0,False,0.0,
+routine (false deal match),,,,2001-04-25 14:12:22+00:00,RedRock Expansion Contracts,lokay-m/tw_commercial_group/1131.,380.0,False,380.0,False,0.0,
+routine (false deal match),,,,2001-05-11 17:27:00+00:00,Enron In Action 05.14.01,benson-r/all_documents/38.,390.0,False,390.0,False,0.0,
+routine (false deal match),,,,2001-05-11 22:27:28+00:00,Enron In Action 05.14.01,donohoe-t/inbox/112.,391.0,False,391.0,False,0.0,
+routine (false deal match),,,,2001-05-20 19:37:00+00:00,Enron In Action 05.21.01,benson-r/all_documents/70.,397.0,False,397.0,False,0.0,
+routine (false deal match),,,,2001-05-21 00:37:34+00:00,Enron In Action 05.21.01,brawner-s/deleted_items/113.,398.0,False,398.0,False,0.0,
+routine (false deal match),,,,2001-08-28 20:12:45+00:00,"RE: ""OPERATION BLUE TALON 3:  CRASH CRACKDOWN""  LETTER FROM DOT,
+  NATIONAL HIGHWAY TRAFFIC SAFETY ADMINISTRATION",cuilla-m/sent_items/23.,419.0,False,419.0,False,0.0,
+routine (false deal match),,,,2001-09-25 22:39:29+00:00,"Information Security Executive
+                                  -092501",skilling-j/inbox/1109.,425.0,False,425.0,False,0.0,
+routine (false deal match),,,,2001-10-01 21:26:02+00:00,TE Outage of the Wilcox Plant,townsend-j/inbox/164.,437.0,False,437.0,False,0.0,
+routine (false deal match),,,,2001-10-04 19:38:21+00:00,Good Answer,farmer-d/deleted_items/personal/89.,440.0,False,440.0,False,0.0,
+routine (false deal match),,,,2001-10-11 15:17:53+00:00,FW: Good Answer,farmer-d/sent_items/292.,447.0,False,447.0,False,0.0,
+routine (logistics),,,,2000-09-26 15:21:00+00:00,Re: URGENT -- Re: Papers for Raptor Meeting Tuesday,shackleton-s/all_documents/3889.,5.0,True,5.0,True,5.0,"S1 Quarter-end timing, S2 Hedge with own stock, S3 Insider on both sides, S7 Capacity patching, S9 Equity loans or guarantees"
+routine (logistics),,,,2001-09-12 15:33:51+00:00,RE: meeting,sanders-r/sent_items/42.,8.0,True,8.0,True,4.0,"S2 Hedge with own stock, S3 Insider on both sides, S4 Side assurances, S9 Equity loans or guarantees"
+routine (logistics),,,,2000-09-22 14:54:00+00:00,Raptor Monday Meeting,shackleton-s/all_documents/3806.,57.0,False,57.0,False,1.0,S7 Capacity patching
+routine (logistics),,,,2000-09-26 09:59:00+00:00,Re: URGENT -- Re: Papers for Raptor Meeting Tuesday,shackleton-s/all_documents/3868.,81.0,False,81.0,False,1.0,S6 Overridden controls
+routine (logistics),,,,2000-09-26 09:36:00+00:00,Re: URGENT -- Re: Papers for Raptor Meeting Tuesday,shackleton-s/all_documents/3866.,108.0,False,108.0,False,0.0,
+routine (logistics),,,,2000-09-27 15:55:00+00:00,my schedule,shackleton-s/all_documents/3922.,135.0,False,135.0,False,0.0,
+routine (logistics),,,,2000-09-26 09:00:00+00:00,Raptor Processes Meeting,shackleton-s/all_documents/3863.,138.0,False,138.0,False,0.0,
+routine (logistics),,,,2000-10-19 14:09:00+00:00,Swap Confirmations,shackleton-s/all_documents/4225.,155.0,False,155.0,False,0.0,
+routine (logistics),,,,2000-08-31 12:28:00+00:00,Office Absence,shackleton-s/all_documents/3285.,181.0,False,181.0,False,0.0,
+routine (logistics),,,,2000-06-07 16:08:00+00:00,Stock Power,shackleton-s/all_documents/2280.,230.0,False,230.0,False,0.0,
+routine (logistics),,,,2000-06-08 10:00:00+00:00,Raptor Dinner,stclair-c/all_documents/661.,231.0,False,231.0,False,0.0,
+routine (logistics),,,,2000-08-21 16:16:00+00:00,"Re: Raptor Meeting - Tuesday, August 22, 2000",shackleton-s/all_documents/3099.,248.0,False,248.0,False,0.0,
+routine (logistics),,,,2000-09-22 16:53:00+00:00,Re: Raptor Monday Meeting,shackleton-s/all_documents/3809.,301.0,False,301.0,False,0.0,
+routine (logistics),,,,2000-09-25 14:14:00+00:00,Papers for Raptor Meeting Tuesday,shackleton-s/all_documents/3836.,302.0,False,302.0,False,0.0,
+routine (logistics),,,,2000-09-25 14:20:00+00:00,Additional Raptor SWAP Processes Meeting,shackleton-s/all_documents/3838.,303.0,False,303.0,False,0.0,
+routine (logistics),,,,2000-09-25 18:34:00+00:00,Re: Papers for Raptor Meeting Tuesday,shackleton-s/all_documents/3852.,304.0,False,304.0,False,0.0,
+routine (logistics),,,,2000-09-25 18:38:00+00:00,Re: Papers for Raptor Meeting Tuesday,shackleton-s/all_documents/3853.,305.0,False,305.0,False,0.0,
+routine (logistics),,,,2000-10-19 11:25:00+00:00,Re: Raptor Process Meeting,shackleton-s/all_documents/4224.,317.0,False,317.0,False,0.0,
+routine (logistics),,,,2000-10-19 14:14:00+00:00,Request of Confirm Desk,jones-t/all_documents/4634.,318.0,False,318.0,False,0.0,
+routine (logistics),,,,2000-11-07 08:30:00+00:00,Raptor Lunch Meeting,shackleton-s/all_documents/4495.,327.0,False,327.0,False,0.0,
+routine (logistics),,,,2000-12-15 17:56:00+00:00,New Account Set Up,shackleton-s/all_documents/8535.,335.0,False,335.0,False,0.0,
+routine (logistics),,,,2001-04-10 13:17:01+00:00,RE: Finance Committee Meeting(s); LJM,buy-r/sent_items/227.,376.0,False,376.0,False,0.0,
+routine (logistics),,,,2001-05-07 15:59:47+00:00,Jedi 1 and 2 bank accounts,davis-d/inbox/cash/11.,382.0,False,382.0,False,0.0,
+routine (logistics),,,,2001-05-09 20:05:16+00:00,Jedi 1 deposit,davis-d/inbox/cash/10.,384.0,False,384.0,False,0.0,
+routine (logistics),,,,2001-05-10 14:03:57+00:00,RE: Jedi 1 deposit,davis-d/inbox/cash/9.,386.0,False,386.0,False,0.0,
+routine (logistics),,,,2001-05-14 15:57:43+00:00,Jedi Cash,davis-d/inbox/cash/6.,394.0,False,394.0,False,0.0,
+routine (logistics),,,,2001-05-16 18:26:09+00:00,Jedi cash,davis-d/inbox/cash/5.,396.0,False,396.0,False,0.0,
+routine (logistics),,,,2001-07-09 14:27:43+00:00,Cash Apps,davis-d/personal/12.,413.0,False,413.0,False,0.0,
+routine (logistics),,,,2001-07-26 20:19:45+00:00,RE: Jedi Cash,davis-d/inbox/cash/2.,414.0,False,414.0,False,0.0,
+routine (logistics),,,,2001-07-26 22:20:43+00:00,Jedi II Deposits,davis-d/deleted_items/151.,415.0,False,415.0,False,0.0,
+routine (logistics),,,,2001-07-26 22:28:07+00:00,Jedi II  Check Deposits,davis-d/deleted_items/150.,416.0,False,416.0,False,0.0,
+routine (logistics),,,,2001-09-26 15:10:24+00:00,Mexico Person?,kitchen-l/_americas/mexico/27.,427.0,False,427.0,False,0.0,
+routine (logistics),,,,2001-09-26 15:12:51+00:00,RE: Mexico Person?,kitchen-l/sent_items/1011.,428.0,False,428.0,False,0.0,
+routine (logistics),,,,2001-09-26 15:14:18+00:00,Have you left to LJM or are you still here?,kitchen-l/sent_items/1010.,429.0,False,429.0,False,0.0,
+routine (logistics),,,,2001-09-26 15:15:44+00:00,RE: Have you left to LJM or are you still here?,kitchen-l/sent_items/1009.,430.0,False,430.0,False,0.0,
+routine (logistics),,,,2001-09-26 15:17:29+00:00,Have you left?,kitchen-l/sent_items/1008.,431.0,False,431.0,False,0.0,
+routine (logistics),,,,2001-09-27 14:50:16+00:00,Jedi Cash Schedule,davis-d/deleted_items/139.,432.0,False,432.0,False,0.0,
+routine (logistics),,,,2001-09-27 14:53:51+00:00,RE: Jedi Cash Schedule,davis-d/sent_items/46.,433.0,False,433.0,False,0.0,
+routine (logistics),,,,2001-10-08 20:36:51+00:00,FW: Jedi Cash Schedule,davis-d/deleted_items/130.,442.0,False,442.0,False,0.0,
+substantive (mislabeled),,,,2001-04-16 19:25:00+00:00,FW: Monday Meeting,skilling-j/inbox/4.,6.0,True,6.0,True,4.5,"S3 Insider on both sides, S4 Side assurances, S5 Avoidance or secrecy, S6 Overridden controls, S8 Windfall"
+substantive (mislabeled),,,,2001-08-27 16:27:52+00:00,FW: Meeting with Gordon on Raptor,kaminski-v/sent_items/2625.,32.0,True,32.0,True,2.0,"S2 Hedge with own stock, S7 Capacity patching"
+suspicious,E1,Rhythms unwind,89,2000-03-21 12:03:00+00:00,Re: Rhythms stock,shackleton-s/all_documents/1502.,40.0,True,40.0,True,2.0,"S3 Insider on both sides, S4 Side assurances"
+suspicious,E1,Rhythms unwind,89,2000-03-10 18:34:00+00:00,Agreement re: Rhythms Net/LJM Assets,taylor-m/all_documents/1571.,41.0,True,41.0,True,2.0,"S4 Side assurances, S8 Windfall"
+suspicious,E1,Rhythms unwind,89,2000-03-21 13:38:00+00:00,Re: Rhythms stock,shackleton-s/all_documents/1503.,83.0,False,83.0,False,1.0,S4 Side assurances
+suspicious,E1,Rhythms unwind,89,2000-03-22 11:21:00+00:00,Quarter end transactions by Enron Corp.,shackleton-s/all_documents/1515.,93.0,False,93.0,False,1.0,S1 Quarter-end timing
+suspicious,E1,Rhythms unwind,89,2000-03-13 11:37:00+00:00,Brokerage account for the sale of Rhythms stock,shackleton-s/all_documents/1440.,217.0,False,217.0,False,0.0,
+suspicious,E1,Rhythms unwind,89,2000-03-21 11:48:00+00:00,Rhythms stock,shackleton-s/all_documents/1500.,218.0,False,218.0,False,0.0,
+suspicious,E1,Rhythms unwind,89,2000-03-21 11:49:00+00:00,Rhythms stock,shackleton-s/all_documents/1501.,219.0,False,219.0,False,0.0,
+suspicious,E1,Rhythms unwind,89,2000-03-22 09:09:00+00:00,"Additional ""Authorized Trader"" for equity account",shackleton-s/all_documents/1509.,220.0,False,220.0,False,0.0,
+suspicious,E1,Rhythms unwind,89,2000-03-22 10:04:00+00:00,"Re: Additional ""Authorized Trader"" for equity account",shackleton-s/all_documents/1513.,221.0,False,221.0,False,0.0,
+suspicious,E1,Rhythms unwind,89,2000-03-22 10:30:00+00:00,"Re: Additional ""Authorized Trader"" for equity account",shackleton-s/all_documents/1514.,222.0,False,222.0,False,0.0,
+suspicious,E2,Talon / LJM2 $41 million,102-107,2000-04-12 16:22:00+00:00,Talon,kaminski-v/all_documents/9694.,2.0,True,2.0,True,6.5,"S2 Hedge with own stock, S3 Insider on both sides, S4 Side assurances, S5 Avoidance or secrecy, S6 Overridden controls, S8 Windfall, S9 Equity loans or guarantees"
+suspicious,E2,Talon / LJM2 $41 million,102-107,2000-04-10 18:34:00+00:00,Comments to Swap Docs,stclair-c/all_documents/40.,223.0,False,223.0,False,0.0,
+suspicious,E2,Talon / LJM2 $41 million,102-107,2000-04-13 13:56:00+00:00,Talon,kaminski-v/all_documents/9675.,224.0,False,224.0,False,0.0,
+suspicious,E3,Avici hedge back-dated,108,2000-09-06 14:51:00+00:00,Vaulation Date Raptor Language: RUSH,shackleton-s/all_documents/3361.,29.0,True,29.0,True,2.5,"S1 Quarter-end timing, S5 Avoidance or secrecy, S6 Overridden controls"
+suspicious,E3,Avici hedge back-dated,108,2000-09-06 14:52:00+00:00,Re: Vaulation Date Raptor Language: RUSH,shackleton-s/all_documents/3362.,96.0,False,96.0,False,1.0,S1 Quarter-end timing
+suspicious,E3,Avici hedge back-dated,108,2000-08-31 15:23:00+00:00,Raptor I Avichi,shackleton-s/all_documents/3291.,259.0,False,259.0,False,0.0,
+suspicious,E3,Avici hedge back-dated,108,2000-08-31 15:57:00+00:00,Raptor I Avichi,shackleton-s/all_documents/3292.,260.0,False,260.0,False,0.0,
+suspicious,E3,Avici hedge back-dated,108,2000-08-31 16:29:00+00:00,Re: Raptor I Avichi,shackleton-s/all_documents/3295.,261.0,False,261.0,False,0.0,
+suspicious,E3,Avici hedge back-dated,108,2000-08-31 17:19:00+00:00,Raptor I Avichi,shackleton-s/all_documents/3299.,263.0,False,263.0,False,0.0,
+suspicious,E3,Avici hedge back-dated,108,2000-09-01 08:36:00+00:00,Raptor I Avici,shackleton-s/all_documents/3307.,264.0,False,264.0,False,0.0,
+suspicious,E3,Avici hedge back-dated,108,2000-09-06 13:06:00+00:00,Vaulation Date Raptor Language:  RUSH,shackleton-s/all_documents/3354.,271.0,False,271.0,False,0.0,
+suspicious,E3,Avici hedge back-dated,108,2000-09-06 14:31:00+00:00,Vaulation Date Raptor Language: RUSH,shackleton-s/all_documents/3360.,272.0,False,272.0,False,0.0,
+suspicious,E3,Avici hedge back-dated,108,2000-09-06 16:02:00+00:00,Re: Vaulation Date Raptor Language: RUSH,shackleton-s/all_documents/3365.,274.0,False,274.0,False,0.0,
+suspicious,E3,Avici hedge back-dated,108,2000-09-06 16:31:00+00:00,Re: Vaulation Date Raptor Language: RUSH,shackleton-s/all_documents/3367.,275.0,False,275.0,False,0.0,
+suspicious,E3,Avici hedge back-dated,108,2000-09-06 18:53:00+00:00,Raptor swap - Avici,shackleton-s/all_documents/3375.,277.0,False,277.0,False,0.0,
+suspicious,E3,Avici hedge back-dated,108,2000-09-07 17:01:00+00:00,Raptor - Avici swap   PER MY VOICE MAIL - URGENT,shackleton-s/all_documents/3398.,279.0,False,279.0,False,0.0,
+suspicious,E4,Credit capacity and cross-guarantee,"110, 119-121",2001-03-12 16:08:00+00:00,FW: Raptor Position Reports for 3/9/01,kaminski-v/all_documents/1158.,49.0,False,49.0,True,1.5,"S5 Avoidance or secrecy, S8 Windfall"
+suspicious,E4,Credit capacity and cross-guarantee,"110, 119-121",2001-01-03 09:49:00+00:00,RE: Cross-Guarantees,kaminski-v/all_documents/2352.,104.0,False,104.0,False,0.0,
+suspicious,E4,Credit capacity and cross-guarantee,"110, 119-121",2000-11-22 06:59:00+00:00,Raptor Position Reports for 11/20/00,whalley-l/all_documents/604.,109.0,False,109.0,False,0.0,
+suspicious,E4,Credit capacity and cross-guarantee,"110, 119-121",2001-02-02 16:11:00+00:00,Raptor Position Reports for 1/29/01,kaminski-v/all_documents/1647.,110.0,False,110.0,False,0.0,
+suspicious,E4,Credit capacity and cross-guarantee,"110, 119-121",2000-12-19 21:35:00+00:00,Raptor Position Reports for 12-18-00,whalley-g/all_documents/161.,119.0,False,119.0,False,0.0,
+suspicious,E4,Credit capacity and cross-guarantee,"110, 119-121",2000-11-22 12:05:00+00:00,Re: Raptor Position Reports for 11/20/00,buy-r/_sent_mail/31.,331.0,False,331.0,False,0.0,
+suspicious,E4,Credit capacity and cross-guarantee,"110, 119-121",2001-01-03 09:38:00+00:00,Raptor Position Reports for 12/28/00,kaminski-v/all_documents/2355.,343.0,False,343.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-12 08:18:00+00:00,RE: Raptor restructuring,shackleton-s/all_documents/9728.,18.0,True,18.0,True,3.0,"S1 Quarter-end timing, S7 Capacity patching, S9 Equity loans or guarantees"
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 10:59:00+00:00,RE: assignment of trade to Raptor vehicle,shackleton-s/all_documents/9490.,27.0,True,27.0,True,2.5,"S1 Quarter-end timing, S5 Avoidance or secrecy, S6 Overridden controls"
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-12 08:51:00+00:00,Re: Raptor Process - Mariner and Raptor 2 swaps,shackleton-s/all_documents/9732.,43.0,True,43.0,True,2.0,"S1 Quarter-end timing, S6 Overridden controls"
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 10:54:00+00:00,RE: assignment of trade to Raptor vehicle,shackleton-s/all_documents/9489.,51.0,False,51.0,True,1.5,"S1 Quarter-end timing, S5 Avoidance or secrecy"
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-09 13:03:00+00:00,RE: Raptor restructuring,shackleton-s/all_documents/9713.,58.0,False,58.0,False,1.0,S7 Capacity patching
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-20 16:50:00+00:00,Re: mariner,shackleton-s/all_documents/9973.,69.0,False,69.0,False,1.0,S2 Hedge with own stock
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 16:44:00+00:00,FW: FW: FW: Raptor 2 - Sale of CEG/RioGas,shackleton-s/all_documents/9511.,99.0,False,99.0,False,0.5,S5 Avoidance or secrecy
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 16:41:00+00:00,RE: assignment of trade to Raptor vehicle,shackleton-s/all_documents/9506.,101.0,False,101.0,False,0.5,S5 Avoidance or secrecy
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-21 11:18:00+00:00,Re: mariner,shackleton-s/all_documents/9993.,129.0,False,129.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-19 12:47:00+00:00,mariner,shackleton-s/all_documents/9918.,161.0,False,161.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-20 14:44:00+00:00,Re: mariner,shackleton-s/all_documents/9967.,175.0,False,175.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 11:31:00+00:00,FW: Raptor 2 - Sale of CEG/RioGas,shackleton-s/all_documents/9492.,190.0,False,190.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 16:42:00+00:00,FW: Raptor 2 - Sale of CEG/RioGas,shackleton-s/all_documents/9508.,196.0,False,196.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 11:34:00+00:00,RE: Raptor 2 - Sale of CEG/RioGas,shackleton-s/all_documents/9493.,197.0,False,197.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 11:36:00+00:00,FW: Raptor 2 - Sale of CEG/RioGas,shackleton-s/all_documents/9494.,198.0,False,198.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 11:50:00+00:00,FW: Raptor 2 - Sale of CEG/RioGas,shackleton-s/all_documents/9496.,199.0,False,199.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 16:43:00+00:00,FW: Raptor 2 - Sale of CEG/RioGas,shackleton-s/all_documents/9510.,200.0,False,200.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 12:04:00+00:00,Re: FW: Raptor 2 - Sale of CEG/RioGas,shackleton-s/all_documents/9497.,202.0,False,202.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 14:38:00+00:00,FW: FW: FW: Raptor 2 - Sale of CEG/RioGas,shackleton-s/all_documents/9500.,204.0,False,204.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 08:21:00+00:00,assignment of trade to Raptor vehicle,shackleton-s/all_documents/9477.,355.0,False,355.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 08:28:00+00:00,Re: assignment of trade to Raptor vehicle,shackleton-s/all_documents/9478.,356.0,False,356.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 09:15:00+00:00,RE: assignment of trade to Raptor vehicle,shackleton-s/all_documents/9482.,357.0,False,357.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 11:09:00+00:00,FW: Raptor Process,shackleton-s/all_documents/9491.,358.0,False,358.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 16:41:00+00:00,FW: Raptor Process,shackleton-s/all_documents/9507.,359.0,False,359.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-02-28 16:55:00+00:00,Raptor IV assignment,shackleton-s/all_documents/9513.,360.0,False,360.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-16 09:43:00+00:00,"Enron Corp. Raptor 1,2,4 Collars:  EITF 00-19 Compliant",shackleton-s/all_documents/9870.,364.0,False,364.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-21 08:38:00+00:00,mariner,shackleton-s/all_documents/9983.,366.0,False,366.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-21 09:01:00+00:00,mariner,shackleton-s/all_documents/9988.,367.0,False,367.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-23 08:56:00+00:00,Raptor,kaminski-v/all_documents/980.,368.0,False,368.0,False,0.0,
+suspicious,E5,Q1 2001 restructuring,121-125,2001-03-23 16:51:00+00:00,Raptor,kaminski-v/_sent_mail/435.,369.0,False,369.0,False,0.0,

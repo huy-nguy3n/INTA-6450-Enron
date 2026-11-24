@@ -63,7 +63,7 @@ PASSAGE_WORDS, OVERLAP = 120, 60
 MAX_PASSAGES = 60                       # per email; longer emails are cut (logged)
 DISCLOSURE = pd.Timestamp("2001-10-16", tz="UTC")   # Q3 2001 loss and LJM equity-reduction announcement
 TOP_PCT = 5                             # a sign is present in the top 5% of in-scope candidates for it
-MIN_SIGNS = 2                           # weighted signs needed to pass
+MIN_SIGNS = 1.5                         # weighted signs needed to pass (was 2; tuned in step 7, see results/step7_sweep.csv)
 COHORT_BONUS, BOTH_SIDES_BONUS = 0.5, 0.5
 TOP_THREADS = 50
 
