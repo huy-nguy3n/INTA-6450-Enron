@@ -54,7 +54,7 @@ Run `scripts/02_export_emails.py`, then `scripts/03_clean_emails.py` (see README
 - [x] Drop bad dates, mass emails (more than 25 recipients), newsletters; emails naming an SPE deal are always kept
 - [x] Spot-check: 0 of 100 randomly sampled dropped emails were SPE-related (`results/step2_dropped_sample.csv`; 7 used words like "hedge" or "equity" in a trading or utility sense, noted in the file)
 - [x] Merge middle-initial address variants automatically
-- [x] Aliases for the key SPE people confirmed in `lists/aliases.csv` (Skilling, Lay, McMahon, Kaminski, Shackleton, Schuler, Derrick, Whalley, Gibner, Port); 182 address variants merged in total
+- [x] Aliases for the key SPE people confirmed in `lists/aliases.csv` (Skilling, Lay, McMahon, Kaminski, Shackleton, Schuler, Derrick, Whalley, Gibner, Port); 182 address variants merged in total (203 after Nathan's step 3 additions, see step 3)
 - [x] Keep June 1999 - Dec 2001 (2002 SPE emails saved in `results/step2_spe_after_window.csv`)
 - [x] Log every count in the funnel log below
 - [x] Run on the real data: 517,401 -> 206,607 clean emails (529 name an LJM, Raptor, Talon or Chewco deal)
@@ -105,7 +105,7 @@ Input: `pd.read_parquet("data/clean/emails_clean")` (in the repo). Search `subje
 
 ## Step 7: Validation and threshold tuning (Duc Huy, Andrew)
 Script: `scripts/07_validation.py` (pandas only; reuses step 6's saved similarities, runs in seconds).
-- [x] Known-suspicious set by fixed rule, written before looking at scores: candidates in 5 Powers Report event windows whose subject names the event (63 emails: Rhythms unwind p. 89, Talon/LJM2 $41M pp. 102-107, Avici back-dating p. 108, credit-capacity shortfall and cross-guarantee pp. 110-121, Q1 2001 restructuring pp. 121-125). Known-routine set: 59 logistics emails and false deal matches. All in `lists/validation_set.csv`
+- [x] Known-suspicious set by fixed rule, written before looking at scores: candidates in 5 Powers Report event windows whose subject names the event (63 emails: Rhythms unwind p. 89, Talon/LJM2 $41M pp. 102-107, Avici back-dating p. 108, credit-capacity shortfall and cross-guarantee pp. 110-121, Q1 2001 restructuring pp. 121-125). Known-routine set: 57 emails (39 logistics, 18 false deal matches), plus 2 re-labeled as substantive after reading. All in `lists/validation_set.csv`
 - [x] Reproduced step 6 exactly (45 emails, 32 threads), then swept TOP_PCT 5-10 and MIN_SIGNS 1.5-2.5 (`results/step7_sweep.csv`)
 - [x] Chosen by the pre-set rule (most events, then fewest routine emails, then closest to 50 threads): **TOP_PCT = 5, MIN_SIGNS = 1.5** -> 51 emails in 34 threads; all 5 events covered (step 6's setting covered 4); 2 routine emails pass; 0 false matches pass; median rank 217 (suspicious) vs 376 (routine)
 - [x] Label check: the 4 "routine" emails that passed were read; 2 were mislabeled by subject and are substantive (they became final emails #4 and #5)
@@ -116,7 +116,7 @@ Script: `scripts/07_validation.py` (pandas only; reuses step 6's saved similarit
 ## Step 8: Pick the final 5-8 emails (Duc Huy, second reviewer)
 - [x] Selection criteria written before reading: `docs/SELECTION_CRITERIA.md`
 - [x] Reviewer 1 (Duc Huy) read all 34 threads: 5 selected, 9 considered but not selected, 20 rejected, each with the failed criterion and reason (`results/step8_selection.csv`)
-- [ ] **Reviewer 2 (suggest Nathan): read the 5 picks and the 9 "considered" threads; fill in `reviewer_2_agrees`**
+- [ ] **Reviewer 2 (suggest Nathan): follow `docs/paper/REVIEWER2.md` (about 45 minutes); fill in `reviewer_2_agrees` and `reviewer_2_note`**
 - [x] Full text of each final email saved in `results/final_emails/`
 
 | # | Date | Email | Main signs | Powers |

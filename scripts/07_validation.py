@@ -178,6 +178,9 @@ def main():
                 "median_rank_suspicious": int(pos["rank"].median()),
                 "median_rank_routine": int(o[o["label"].str.startswith("routine", na=False)]["rank"].median()),
             })
+            nb = score(s.assign(in_cohort=False, both_sides=False), pct, ms).merge(val[["id", "label"]], on="id", how="left")
+            sweep[-1]["median_rank_suspicious_no_network"] = int(nb[nb["label"] == "suspicious"]["rank"].median())
+            sweep[-1]["median_rank_routine_no_network"] = int(nb[nb["label"].str.startswith("routine", na=False)]["rank"].median())
     sw = pd.DataFrame(sweep)
     sw["negatives_passing"] = sw["logistics_passing"] + sw["false_match_passing"]
     ok = sw[sw["threads"] <= MAX_THREADS].copy()

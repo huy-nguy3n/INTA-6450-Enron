@@ -1,6 +1,6 @@
 # Text Search and Scoring Method (Steps 5 and 6)
 
-*Draft by Andrew Naidenov for Duc Huy to merge. Citations are in MLA format to match the rest of the paper; Works Cited entries are included below. Drafted with assistance from Claude (AI); include in the AI disclosure.*
+*Draft by Andrew Naidenov for Duc Huy to merge. Nov 24: Duc Huy updated the step 4 bonus sentence, the Results paragraph and the table to match steps 4 and 7 (numbers from `docs/paper/NUMBERS.md`); Andrew to review. Citations are in MLA format to match the rest of the paper; Works Cited entries are included below. Drafted with assistance from Claude (AI); include in the AI disclosure.*
 
 After cleaning the emails (Step 2) and identifying the relevant network (Step 4), the text analysis had two goals: identify emails discussing specific SPE deals and rank those emails by how strongly they indicated potential wrongdoing. This ranking helped reviewers in Step 8 prioritize the most relevant conversations. The analysis is implemented in `scripts/05_keyword_ranking.py` and `scripts/06_sign_scoring.py`. It processes all 206,607 cleaned emails in approximately two minutes, with an additional 17-minute initial run to generate text embeddings.
 
@@ -44,9 +44,9 @@ To focus the analysis on communications preceding the public announcement, we ex
 
 An email passed the final scoring criteria if it demonstrated at least two signs. We counted avoidance-related language (such as "call me" or "don't forward") as half a sign because this language can also appear in ordinary business communications.
 
-The purpose of requiring multiple signs was to reduce the likelihood that an innocent email would be flagged based on a single coincidental match. Emails were ranked first by the number of signs identified and then by their average similarity score. The method also adds a half-point ranking bonus when a sender or recipient belongs to the network cohort identified in Step 4, or when a thread includes participants from both the Enron and LJM sides; the results below were produced before the Step 4 cohort was available, so this bonus is not yet reflected.
+The purpose of requiring multiple signs was to reduce the likelihood that an innocent email would be flagged based on a single coincidental match. Emails were ranked first by the number of signs identified and then by their average similarity score. The method also adds a half-point ranking bonus when a sender or recipient belongs to the network cohort identified in Step 4, or when a thread includes participants from both the Enron and LJM sides; these bonuses change the ranking but not which emails pass (Section 4.5).
 
-**Results.** The preliminary analysis identified 45 emails across 32 threads. The highest-ranked threads included an August 2001 email forwarded from Andrew Fastow titled "Private Equity Transactions and LJM2," an April 2000 Talon analysis, a March 2001 Raptor restructuring discussion, the "Raptor 2 hedge" thread, and Vince Kaminski's October 2001 "LJM/Raptor valuations."
+**Results.** This first pass identified 45 emails across 32 threads. In Step 7 (Section 4.5), we tested the threshold against five events documented in the Powers Report: the two-sign rule caught four of them, and lowering it to 1.5 signs caught all five without letting more routine emails through. The final review list therefore contained 51 emails across 34 threads. The highest-ranked threads included an August 2001 email forwarded from Andrew Fastow titled "Private Equity Transactions and LJM2," an April 2000 Talon analysis, a March 2001 Raptor restructuring discussion, the "Raptor 2 hedge" thread, and Vince Kaminski's October 2001 "LJM/Raptor valuations."
 
 A high score indicates that an email discusses concepts associated with our defined signs; it does not establish wrongdoing. Some highly ranked threads involved routine legal paperwork, such as determining who was authorized to sign documents for LJM. For this reason, two reviewers evaluated the highest-ranked threads against a written checklist in Step 8.
 
@@ -58,6 +58,8 @@ A high score indicates that an email discusses concepts associated with our defi
 | 6b | Exclude emails sent on or after October 16, 2001 | 548 | 448 |
 | 6c | Require an SPE deal reference and at least two signs | 448 | 45 |
 | 6d | Group qualifying emails into threads | 45 | 32 |
+| 7b | Tuned rule from Step 7: at least 1.5 signs | 448 | 51 |
+| 7c | Group qualifying emails into threads (review list for Step 8) | 51 | 34 |
 
 ## Limitations and Potential Improvements
 

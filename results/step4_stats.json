@@ -1,0 +1,25 @@
+{
+ "people": 40412,
+ "pairs": 135913,
+ "communities": 920,
+ "seeds": 35,
+ "region_communities": [
+  {
+   "size": 4029,
+   "seeds": 14
+  },
+  {
+   "size": 3693,
+   "seeds": 12
+  }
+ ],
+ "region_people": 7722,
+ "cohort": 362,
+ "cohort_seeds": 35,
+ "system_removed": 3,
+ "emails_touching_cohort": 66334,
+ "both_sides_threads": 194,
+ "both_sides_emails": 355,
+ "control_people": 17,
+ "ljm_people": 9
+}

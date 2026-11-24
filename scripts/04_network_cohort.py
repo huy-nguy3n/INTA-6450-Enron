@@ -138,6 +138,14 @@ def main():
         {"step": "4e", "what": "Emails in 'both sides' threads (ranking bonus, nothing removed)", "emails_in": len(d), "emails_out": len(bs)},
     ]).to_csv(RES / "funnel_step4.csv", index=False)
 
+    import json
+    json.dump({"people": g.number_of_nodes(), "pairs": g.number_of_edges(), "communities": len(comms),
+               "seeds": len(seeds), "region_communities": [{"size": len(comms[c]), "seeds": per[c]} for c in keep],
+               "region_people": len(region), "cohort": len(cohort), "cohort_seeds": len(S),
+               "system_removed": len(removed), "emails_touching_cohort": int(sum(touches)),
+               "both_sides_threads": len(both_keys), "both_sides_emails": len(bs),
+               "control_people": len(control), "ljm_people": len(ljm)},
+              open(RES / "step4_stats.json", "w"), indent=1)
     chart(g, co, S, control, is_ljm, people)
 
 
