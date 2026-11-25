@@ -16,6 +16,8 @@
  "region_people": 7722,
  "cohort": 362,
  "cohort_seeds": 35,
+ "top_pct_people": 1155,
+ "top_pct_with_seed_contacts": 330,
  "system_removed": 3,
  "emails_touching_cohort": 66334,
  "both_sides_threads": 194,

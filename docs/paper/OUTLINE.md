@@ -71,9 +71,6 @@ attachments; deleted or redacted email; intent cannot be proven from email alone
 
 **Works Cited (MLA).** `docs/SOURCES.md` plus Andrew's entries. Every Powers fact gets a page cite, e.g. (Powers 125).
 
-**AI-use disclosure.** What each member used AI for (Andrew's notes already say so; Duc Huy's steps 2, 4, 7, 8
-and the notes were done with Claude).
-
 **Appendix A: final emails (~5 p).** `docs/paper/appendix_A_emails.md`, generated; cuts marked [...]. Use a 9-10 pt
 monospace font so each email fits on about a page (#3 is the longest, about 1.3 pages).
 

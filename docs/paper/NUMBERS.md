@@ -47,6 +47,8 @@ Step 4 rows count people (4a-4c) or flagged emails (4d-4e); step 4 removes nothi
 - region people: 7,722
 - cohort: 362
 - cohort seeds: 35
+- top pct people: 1,155
+- top pct with seed contacts: 330
 - system removed: 3
 - emails touching cohort: 66,334
 - both sides threads: 194

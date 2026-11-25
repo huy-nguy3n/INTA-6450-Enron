@@ -142,7 +142,7 @@ def main():
     json.dump({"people": g.number_of_nodes(), "pairs": g.number_of_edges(), "communities": len(comms),
                "seeds": len(seeds), "region_communities": [{"size": len(comms[c]), "seeds": per[c]} for c in keep],
                "region_people": len(region), "cohort": len(cohort), "cohort_seeds": len(S),
-               "system_removed": len(removed), "emails_touching_cohort": int(sum(touches)),
+               "top_pct_people": len(top), "top_pct_with_seed_contacts": len(picked), "system_removed": len(removed), "emails_touching_cohort": int(sum(touches)),
                "both_sides_threads": len(both_keys), "both_sides_emails": len(bs),
                "control_people": len(control), "ljm_people": len(ljm)},
               open(RES / "step4_stats.json", "w"), indent=1)
